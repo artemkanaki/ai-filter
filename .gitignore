@@ -1,0 +1,6 @@
+.env
+.idea
+node_modules
+ai-filter.iml
+dist
+private
