@@ -1,0 +1,1020 @@
+[
+  {
+    "id": 1,
+    "skill": "aws",
+    "category": "cloud",
+    "tags": [
+      "cloud",
+      "iac",
+      "devops"
+    ],
+    "text": "AWS - Amazon Web Services. Experience designing and operating workloads on EC2, ECS/EKS, S3, RDS, IAM, VPC, CloudWatch, and CloudFront; cost awareness and well-architected patterns."
+  },
+  {
+    "id": 2,
+    "skill": "azure",
+    "category": "cloud",
+    "tags": [
+      "cloud",
+      "devops"
+    ],
+    "text": "Microsoft Azure cloud: AKS, App Service, Functions, Storage, Cosmos DB, VNets, Monitor, AAD integration, and enterprise networking/governance."
+  },
+  {
+    "id": 3,
+    "skill": "gcp",
+    "category": "cloud",
+    "tags": [
+      "cloud",
+      "devops"
+    ],
+    "text": "Google Cloud Platform: GKE, Cloud Run, Compute Engine, Cloud Storage, Cloud SQL/Spanner, IAM, VPC, and Cloud Logging/Monitoring."
+  },
+  {
+    "id": 4,
+    "skill": "terraform",
+    "category": "iac",
+    "tags": [
+      "iac",
+      "cloud",
+      "devops"
+    ],
+    "text": "Terraform IaC: write reusable modules, remote state, workspaces, plan/apply pipelines, policy-as-code, and cloud provisioning across AWS/Azure/GCP."
+  },
+  {
+    "id": 5,
+    "skill": "ansible",
+    "category": "iac",
+    "tags": [
+      "automation",
+      "config-mgmt"
+    ],
+    "text": "Ansible configuration management with playbooks/roles, idempotent server provisioning, inventory, and CI integration."
+  },
+  {
+    "id": 6,
+    "skill": "kubernetes",
+    "category": "orchestration",
+    "tags": [
+      "containers",
+      "devops"
+    ],
+    "text": "Kubernetes operations: cluster design, deployments, services/ingress, HPA, RBAC, namespaces, security policies, and troubleshooting pods/nodes."
+  },
+  {
+    "id": 7,
+    "skill": "docker",
+    "category": "containers",
+    "tags": [
+      "containers",
+      "devops"
+    ],
+    "text": "Docker images and containers: multi-stage builds, slim images, compose, registry usage, and container security basics."
+  },
+  {
+    "id": 8,
+    "skill": "helm",
+    "category": "orchestration",
+    "tags": [
+      "kubernetes",
+      "packaging"
+    ],
+    "text": "Helm charts for packaging K8s apps: chart templating, values management, versioning, and Helm releases in CI/CD."
+  },
+  {
+    "id": 9,
+    "skill": "linux",
+    "category": "systems",
+    "tags": [
+      "os",
+      "sre"
+    ],
+    "text": "Linux systems administration: filesystems, processes, networking, systemd, permissions, shell tooling, and performance basics."
+  },
+  {
+    "id": 10,
+    "skill": "bash",
+    "category": "programming",
+    "tags": [
+      "scripting",
+      "automation"
+    ],
+    "text": "Bash scripting for automation: robust CLI tools, pipelines, error handling (set -euo pipefail), and task orchestration."
+  },
+  {
+    "id": 11,
+    "skill": "zsh",
+    "category": "programming",
+    "tags": [
+      "shell",
+      "productivity"
+    ],
+    "text": "Zsh shell usage and scripting: advanced prompts, completion, plugins (oh-my-zsh), and developer productivity."
+  },
+  {
+    "id": 12,
+    "skill": "python",
+    "category": "programming",
+    "tags": [
+      "backend",
+      "scripting"
+    ],
+    "text": "Python for backend and data tasks: fast APIs, CLI tools, data processing, packaging, virtualenv/poetry, and typing."
+  },
+  {
+    "id": 13,
+    "skill": "typescript",
+    "category": "programming",
+    "tags": [
+      "frontend",
+      "backend"
+    ],
+    "text": "TypeScript for safer JS: strict types, generics, interfaces, build tooling, and full-stack usage (Node + web)."
+  },
+  {
+    "id": 14,
+    "skill": "javascript",
+    "category": "programming",
+    "tags": [
+      "frontend",
+      "backend"
+    ],
+    "text": "JavaScript fundamentals: async/await, modules, DOM, Node.js runtime, and modern ES features."
+  },
+  {
+    "id": 15,
+    "skill": "nodejs",
+    "category": "backend",
+    "tags": [
+      "runtime",
+      "server"
+    ],
+    "text": "Node.js services: event loop, streams, clustering, performance, and building APIs with popular frameworks."
+  },
+  {
+    "id": 16,
+    "skill": "express",
+    "category": "backend",
+    "tags": [
+      "api",
+      "node"
+    ],
+    "text": "Express.js for HTTP APIs: routers, middleware, validation, error handling, and auth patterns."
+  },
+  {
+    "id": 17,
+    "skill": "nestjs",
+    "category": "backend",
+    "tags": [
+      "api",
+      "node"
+    ],
+    "text": "NestJS modular architecture: DI, providers, pipes/guards, interceptors, GraphQL, and testing."
+  },
+  {
+    "id": 18,
+    "skill": "java",
+    "category": "programming",
+    "tags": [
+      "backend"
+    ],
+    "text": "Java backend development: JVM performance, concurrency, build tools (Maven/Gradle), and enterprise stacks."
+  },
+  {
+    "id": 19,
+    "skill": "spring-boot",
+    "category": "backend",
+    "tags": [
+      "java",
+      "api"
+    ],
+    "text": "Spring Boot microservices: REST, data access (JPA), security, actuator/metrics, configs, and tests."
+  },
+  {
+    "id": 20,
+    "skill": "go",
+    "category": "programming",
+    "tags": [
+      "backend",
+      "systems"
+    ],
+    "text": "Go (Golang): goroutines/channels, stdlib HTTP, binaries, performance, and cloud-native services."
+  },
+  {
+    "id": 21,
+    "skill": "golang",
+    "category": "programming",
+    "tags": [
+      "backend",
+      "systems"
+    ],
+    "text": "Golang synonym: same as Go language; strong for CLI tools, services, and concurrency."
+  },
+  {
+    "id": 22,
+    "skill": "csharp",
+    "category": "programming",
+    "tags": [
+      "backend",
+      ".net"
+    ],
+    "text": "C#/.NET development: ASP.NET Core APIs, LINQ, async patterns, and cross-platform builds."
+  },
+  {
+    "id": 23,
+    "skill": "dotnet-core",
+    "category": "backend",
+    "tags": [
+      "csharp",
+      ".net"
+    ],
+    "text": ".NET Core/ASP.NET Core services: DI, middleware, EF Core, and cloud deployment."
+  },
+  {
+    "id": 24,
+    "skill": "php",
+    "category": "programming",
+    "tags": [
+      "backend",
+      "web"
+    ],
+    "text": "PHP web backends: modern frameworks, composer, and pragmatic CRUD/services."
+  },
+  {
+    "id": 25,
+    "skill": "laravel",
+    "category": "backend",
+    "tags": [
+      "php",
+      "api"
+    ],
+    "text": "Laravel framework: Eloquent, queues, events, migrations, Blade, and robust REST APIs."
+  },
+  {
+    "id": 26,
+    "skill": "ruby",
+    "category": "programming",
+    "tags": [
+      "backend"
+    ],
+    "text": "Ruby language and ecosystem for web apps and scripting."
+  },
+  {
+    "id": 27,
+    "skill": "rails",
+    "category": "backend",
+    "tags": [
+      "ruby",
+      "web"
+    ],
+    "text": "Ruby on Rails: MVC, Active Record, conventions, and rapid CRUD development."
+  },
+  {
+    "id": 28,
+    "skill": "graphql",
+    "category": "api",
+    "tags": [
+      "api",
+      "schema"
+    ],
+    "text": "GraphQL APIs: schema design, resolvers, pagination, federation, N+1 mitigation, and caching."
+  },
+  {
+    "id": 29,
+    "skill": "rest-api",
+    "category": "api",
+    "tags": [
+      "api",
+      "http"
+    ],
+    "text": "RESTful API design: resources, status codes, pagination, idempotency, and versioning."
+  },
+  {
+    "id": 30,
+    "skill": "grpc",
+    "category": "api",
+    "tags": [
+      "rpc",
+      "performance"
+    ],
+    "text": "gRPC services: protobuf IDLs, bidi streaming, deadlines, and efficient service-to-service comms."
+  },
+  {
+    "id": 31,
+    "skill": "sql",
+    "category": "data",
+    "tags": [
+      "databases",
+      "queries"
+    ],
+    "text": "SQL proficiency: joins, indexing, transactions, query plans, normalization, and performance tuning."
+  },
+  {
+    "id": 32,
+    "skill": "postgresql",
+    "category": "data",
+    "tags": [
+      "db",
+      "sql"
+    ],
+    "text": "PostgreSQL: schemas, indexes/GIN, JSONB, window functions, locking, and replication basics."
+  },
+  {
+    "id": 33,
+    "skill": "mysql",
+    "category": "data",
+    "tags": [
+      "db",
+      "sql"
+    ],
+    "text": "MySQL: schema design, indexes, InnoDB, replication, and practical optimization."
+  },
+  {
+    "id": 34,
+    "skill": "mariadb",
+    "category": "data",
+    "tags": [
+      "db",
+      "sql"
+    ],
+    "text": "MariaDB operations and SQL usage; drop-in for MySQL with extra features."
+  },
+  {
+    "id": 35,
+    "skill": "mongodb",
+    "category": "data",
+    "tags": [
+      "nosql",
+      "document"
+    ],
+    "text": "MongoDB: document modeling, indexes, aggregation, transactions, and scaling considerations."
+  },
+  {
+    "id": 36,
+    "skill": "redis",
+    "category": "data",
+    "tags": [
+      "cache",
+      "kv"
+    ],
+    "text": "Redis for caching, pub/sub, streams, locks, and data structures (sets, sorted sets, hashes)."
+  },
+  {
+    "id": 37,
+    "skill": "elasticsearch",
+    "category": "search",
+    "tags": [
+      "search",
+      "analytics"
+    ],
+    "text": "Elasticsearch: indexing, analyzers, queries/aggregations, relevance tuning, and operations."
+  },
+  {
+    "id": 38,
+    "skill": "rabbitmq",
+    "category": "messaging",
+    "tags": [
+      "mq",
+      "async"
+    ],
+    "text": "RabbitMQ: exchanges/queues, routing keys, acknowledgments, dead-lettering, and reliability."
+  },
+  {
+    "id": 39,
+    "skill": "kafka",
+    "category": "messaging",
+    "tags": [
+      "streaming",
+      "mq"
+    ],
+    "text": "Apache Kafka: topics/partitions, consumer groups, offsets, retention, and stream processing."
+  },
+  {
+    "id": 40,
+    "skill": "nats",
+    "category": "messaging",
+    "tags": [
+      "mq",
+      "eventing"
+    ],
+    "text": "NATS messaging and JetStream: lightweight pub/sub, request-reply, and streaming features."
+  },
+  {
+    "id": 41,
+    "skill": "prometheus",
+    "category": "observability",
+    "tags": [
+      "metrics",
+      "monitoring"
+    ],
+    "text": "Prometheus metrics: exporters, PromQL, recording/alerting rules, and service dashboards."
+  },
+  {
+    "id": 42,
+    "skill": "grafana",
+    "category": "observability",
+    "tags": [
+      "dashboards",
+      "monitoring"
+    ],
+    "text": "Grafana dashboards and alerts: time-series visualization, panels, and alert routing."
+  },
+  {
+    "id": 43,
+    "skill": "datadog",
+    "category": "observability",
+    "tags": [
+      "apm",
+      "logs"
+    ],
+    "text": "Datadog APM/logs/metrics: dashboards, traces, monitors, SLOs, and alerting workflows."
+  },
+  {
+    "id": 44,
+    "skill": "newrelic",
+    "category": "observability",
+    "tags": [
+      "apm",
+      "monitoring"
+    ],
+    "text": "New Relic APM/infra monitoring for distributed apps and services."
+  },
+  {
+    "id": 45,
+    "skill": "sentry",
+    "category": "observability",
+    "tags": [
+      "errors",
+      "monitoring"
+    ],
+    "text": "Sentry error monitoring: releases, source maps, performance traces, and alert triage."
+  },
+  {
+    "id": 46,
+    "skill": "opentelemetry",
+    "category": "observability",
+    "tags": [
+      "otel",
+      "tracing"
+    ],
+    "text": "OpenTelemetry: traces/metrics/logs instrumentation, collectors, and vendor-agnostic pipelines."
+  },
+  {
+    "id": 47,
+    "skill": "cicd",
+    "category": "delivery",
+    "tags": [
+      "automation",
+      "pipelines"
+    ],
+    "text": "CI/CD pipelines: build, test, scan, and deploy with artifacts, environments, and approvals."
+  },
+  {
+    "id": 48,
+    "skill": "jenkins",
+    "category": "delivery",
+    "tags": [
+      "cicd"
+    ],
+    "text": "Jenkins pipelines: declarative pipelines, agents, shared libraries, and scaling CI workers."
+  },
+  {
+    "id": 49,
+    "skill": "github-actions",
+    "category": "delivery",
+    "tags": [
+      "cicd",
+      "git"
+    ],
+    "text": "GitHub Actions workflows: reusable actions, matrices, environments, OIDC to cloud, and secrets."
+  },
+  {
+    "id": 50,
+    "skill": "gitlab-ci",
+    "category": "delivery",
+    "tags": [
+      "cicd",
+      "git"
+    ],
+    "text": "GitLab CI/CD: pipelines, runners, artifacts, environments, and review apps."
+  },
+  {
+    "id": 51,
+    "skill": "argo-cd",
+    "category": "delivery",
+    "tags": [
+      "gitops",
+      "k8s"
+    ],
+    "text": "Argo CD GitOps: app-of-apps, sync policies, health checks, and progressive delivery."
+  },
+  {
+    "id": 52,
+    "skill": "fluxcd",
+    "category": "delivery",
+    "tags": [
+      "gitops",
+      "k8s"
+    ],
+    "text": "FluxCD GitOps: reconcilers, Helm controller, Kustomize, and multi-env deployments."
+  },
+  {
+    "id": 53,
+    "skill": "pulumi",
+    "category": "iac",
+    "tags": [
+      "iac",
+      "cloud"
+    ],
+    "text": "Pulumi IaC in real languages (TS/Python/Go): stacks, components, and policy integration."
+  },
+  {
+    "id": 54,
+    "skill": "cloudformation",
+    "category": "iac",
+    "tags": [
+      "aws",
+      "iac"
+    ],
+    "text": "AWS CloudFormation: templates/stacks, change sets, and infrastructure lifecycles."
+  },
+  {
+    "id": 55,
+    "skill": "nginx",
+    "category": "networking",
+    "tags": [
+      "proxy",
+      "http"
+    ],
+    "text": "NGINX/Ingress: reverse proxying, load balancing, TLS, caching, and request routing."
+  },
+  {
+    "id": 56,
+    "skill": "haproxy",
+    "category": "networking",
+    "tags": [
+      "proxy",
+      "lb"
+    ],
+    "text": "HAProxy: L4/L7 load balancing, health checks, stickiness, and high availability."
+  },
+  {
+    "id": 57,
+    "skill": "load-balancing",
+    "category": "networking",
+    "tags": [
+      "lb",
+      "scalability"
+    ],
+    "text": "Designing L4/L7 load balancing, traffic shaping, health checks, and failover strategies."
+  },
+  {
+    "id": 58,
+    "skill": "cdn",
+    "category": "networking",
+    "tags": [
+      "edge",
+      "performance"
+    ],
+    "text": "Content Delivery Networks: edge caching, TTLs, cache keys, and image/asset optimization."
+  },
+  {
+    "id": 59,
+    "skill": "api-gateway",
+    "category": "api",
+    "tags": [
+      "gateway",
+      "authz"
+    ],
+    "text": "API gateways: routing, rate limiting, auth, transformations, and observability at the edge."
+  },
+  {
+    "id": 60,
+    "skill": "oauth2",
+    "category": "security",
+    "tags": [
+      "auth",
+      "standards"
+    ],
+    "text": "OAuth 2.0 flows (Auth Code, Client Credentials, PKCE), scopes, and token lifecycles."
+  },
+  {
+    "id": 61,
+    "skill": "oidc",
+    "category": "security",
+    "tags": [
+      "auth",
+      "identity"
+    ],
+    "text": "OpenID Connect on top of OAuth2: ID tokens, userinfo, claims, and SSO integrations."
+  },
+  {
+    "id": 62,
+    "skill": "saml",
+    "category": "security",
+    "tags": [
+      "sso",
+      "enterprise"
+    ],
+    "text": "SAML SSO for enterprise identity federation, assertions, and SP/IdP setup."
+  },
+  {
+    "id": 63,
+    "skill": "jwt",
+    "category": "security",
+    "tags": [
+      "tokens",
+      "auth"
+    ],
+    "text": "JWT tokens: signing, verification, expiration, refresh flows, and secure storage."
+  },
+  {
+    "id": 64,
+    "skill": "sso",
+    "category": "security",
+    "tags": [
+      "identity",
+      "login"
+    ],
+    "text": "Single Sign-On across apps using OIDC/SAML, centralized sessions, and user provisioning."
+  },
+  {
+    "id": 65,
+    "skill": "encryption",
+    "category": "security",
+    "tags": [
+      "crypto"
+    ],
+    "text": "Encryption at rest/in transit, KMS/HSM usage, key rotation, and secure secrets handling."
+  },
+  {
+    "id": 66,
+    "skill": "tls",
+    "category": "security",
+    "tags": [
+      "crypto",
+      "network"
+    ],
+    "text": "TLS/HTTPS: certs, ciphers, mutual TLS, OCSP, and secure web transport."
+  },
+  {
+    "id": 67,
+    "skill": "iam",
+    "category": "security",
+    "tags": [
+      "access",
+      "governance"
+    ],
+    "text": "Identity and Access Management: roles, least privilege, RBAC/ABAC, audit trails, and reviews."
+  },
+  {
+    "id": 68,
+    "skill": "zero-trust",
+    "category": "security",
+    "tags": [
+      "network",
+      "policy"
+    ],
+    "text": "Zero-trust networking: verify explicitly, microsegmentation, device posture, and strong identity."
+  },
+  {
+    "id": 69,
+    "skill": "network-security",
+    "category": "security",
+    "tags": [
+      "network",
+      "defense"
+    ],
+    "text": "Network security controls: firewalls, WAF, IDS/IPS, bastions, and segmentation."
+  },
+  {
+    "id": 70,
+    "skill": "vpc",
+    "category": "networking",
+    "tags": [
+      "cloud",
+      "network"
+    ],
+    "text": "Virtual Private Clouds: subnets, routing, NAT, security groups, and private connectivity."
+  },
+  {
+    "id": 71,
+    "skill": "firewalls",
+    "category": "security",
+    "tags": [
+      "network"
+    ],
+    "text": "Firewall policies and appliances: inbound/outbound rules, zones, and change control."
+  },
+  {
+    "id": 72,
+    "skill": "monitoring",
+    "category": "observability",
+    "tags": [
+      "ops",
+      "reliability"
+    ],
+    "text": "Service monitoring strategy: SLI/SLO/SLA design, golden signals, and actionable alerts."
+  },
+  {
+    "id": 73,
+    "skill": "alerting",
+    "category": "observability",
+    "tags": [
+      "ops",
+      "reliability"
+    ],
+    "text": "Alerting pipelines: thresholds vs SLOs, routing/escalation, and noise reduction."
+  },
+  {
+    "id": 74,
+    "skill": "incident-management",
+    "category": "sre",
+    "tags": [
+      "operations",
+      "reliability"
+    ],
+    "text": "Incident management: triage, roles (IC, comms), timelines, status updates, and follow-ups."
+  },
+  {
+    "id": 75,
+    "skill": "oncall",
+    "category": "sre",
+    "tags": [
+      "operations"
+    ],
+    "text": "On-call practices: rotations, runbooks, escalation policies, and healthy incident culture."
+  },
+  {
+    "id": 76,
+    "skill": "postmortems",
+    "category": "sre",
+    "tags": [
+      "learning",
+      "process"
+    ],
+    "text": "Blameless postmortems: root causes, corrective actions, prevention, and knowledge sharing."
+  },
+  {
+    "id": 77,
+    "skill": "root-cause-analysis",
+    "category": "sre",
+    "tags": [
+      "analysis",
+      "quality"
+    ],
+    "text": "RCA techniques: 5 Whys, fishbone, timelines, contributing factors, and systemic fixes."
+  },
+  {
+    "id": 78,
+    "skill": "observability",
+    "category": "observability",
+    "tags": [
+      "telemetry",
+      "insights"
+    ],
+    "text": "Full observability: metrics, logs, traces, exemplars, correlation, and user-centric views."
+  },
+  {
+    "id": 79,
+    "skill": "tracing",
+    "category": "observability",
+    "tags": [
+      "performance",
+      "debug"
+    ],
+    "text": "Distributed tracing: spans, context propagation, sampling, and latency bottleneck analysis."
+  },
+  {
+    "id": 80,
+    "skill": "feature-flags",
+    "category": "delivery",
+    "tags": [
+      "release",
+      "experiments"
+    ],
+    "text": "Feature flags/experimentation: toggles, gradual rollouts, A/B testing, and safe rollbacks."
+  },
+  {
+    "id": 81,
+    "skill": "blue-green-deployments",
+    "category": "delivery",
+    "tags": [
+      "release",
+      "safety"
+    ],
+    "text": "Blue-green deployments: parallel environments, instant switchovers, and rollback safety."
+  },
+  {
+    "id": 82,
+    "skill": "canary-releases",
+    "category": "delivery",
+    "tags": [
+      "progressive",
+      "risk"
+    ],
+    "text": "Canary releases: small traffic slices, automated analysis, and progressive exposure."
+  },
+  {
+    "id": 83,
+    "skill": "testing",
+    "category": "quality",
+    "tags": [
+      "qa",
+      "automation"
+    ],
+    "text": "Testing strategy: pyramid, mocks, contracts, non-functional tests, and CI enforcement."
+  },
+  {
+    "id": 84,
+    "skill": "unit-testing",
+    "category": "quality",
+    "tags": [
+      "qa"
+    ],
+    "text": "Unit testing: fast, isolated tests with clear assertions and coverage discipline."
+  },
+  {
+    "id": 85,
+    "skill": "integration-testing",
+    "category": "quality",
+    "tags": [
+      "qa"
+    ],
+    "text": "Integration tests: realistic envs, containers, contracts, and data setup/teardown."
+  },
+  {
+    "id": 86,
+    "skill": "load-testing",
+    "category": "quality",
+    "tags": [
+      "performance"
+    ],
+    "text": "Load/perf testing: throughput, latency, saturation, error rates, and capacity planning."
+  },
+  {
+    "id": 87,
+    "skill": "chaos-engineering",
+    "category": "reliability",
+    "tags": [
+      "resilience"
+    ],
+    "text": "Chaos experiments: failure injection, steady-state hypotheses, and resilience hardening."
+  },
+  {
+    "id": 88,
+    "skill": "aiops",
+    "category": "ai",
+    "tags": [
+      "ops",
+      "ml"
+    ],
+    "text": "AIOps: ML-assisted anomaly detection, event correlation, and proactive reliability."
+  },
+  {
+    "id": 89,
+    "skill": "mlops",
+    "category": "ai",
+    "tags": [
+      "ml",
+      "ops"
+    ],
+    "text": "MLOps: model packaging, feature stores, deployment, monitoring, and retraining loops."
+  },
+  {
+    "id": 90,
+    "skill": "data-pipelines",
+    "category": "data",
+    "tags": [
+      "etl",
+      "orchestration"
+    ],
+    "text": "Data pipelines and orchestration: batch/stream, lineage, quality checks, and SLAs."
+  },
+  {
+    "id": 91,
+    "skill": "etl",
+    "category": "data",
+    "tags": [
+      "transform",
+      "ingest"
+    ],
+    "text": "ETL/ELT design: connectors, transformations, scheduling, and warehouse loading."
+  },
+  {
+    "id": 92,
+    "skill": "airflow",
+    "category": "data",
+    "tags": [
+      "orchestration"
+    ],
+    "text": "Apache Airflow DAGs: operators, sensors, retries, backfills, and observability."
+  },
+  {
+    "id": 93,
+    "skill": "pandas",
+    "category": "data",
+    "tags": [
+      "python",
+      "analysis"
+    ],
+    "text": "Pandas data analysis: DataFrames, joins, groupby, vectorization, and I/O."
+  },
+  {
+    "id": 94,
+    "skill": "numpy",
+    "category": "data",
+    "tags": [
+      "python",
+      "math"
+    ],
+    "text": "NumPy arrays: vectorized math, broadcasting, and numerical performance."
+  },
+  {
+    "id": 95,
+    "skill": "pytorch",
+    "category": "ai",
+    "tags": [
+      "dl",
+      "training"
+    ],
+    "text": "PyTorch deep learning: tensors, autograd, modules, training loops, and inference."
+  },
+  {
+    "id": 96,
+    "skill": "tensorflow",
+    "category": "ai",
+    "tags": [
+      "dl",
+      "training"
+    ],
+    "text": "TensorFlow/Keras: model building, training, serving, and ecosystem tools."
+  },
+  {
+    "id": 97,
+    "skill": "huggingface",
+    "category": "ai",
+    "tags": [
+      "nlp",
+      "models"
+    ],
+    "text": "Hugging Face transformers/datasets: fine-tuning, tokenizers, and pipelines."
+  },
+  {
+    "id": 98,
+    "skill": "langchain",
+    "category": "ai",
+    "tags": [
+      "llm",
+      "orchestration"
+    ],
+    "text": "LangChain for LLM apps: chains, tools, agents, memory, and retrieval integrations."
+  },
+  {
+    "id": 99,
+    "skill": "rag",
+    "category": "ai",
+    "tags": [
+      "retrieval",
+      "semantics"
+    ],
+    "text": "Retrieval-Augmented Generation: chunking, embeddings, top-k recall, reranking, and grounded answers."
+  },
+  {
+    "id": 100,
+    "skill": "vector-databases",
+    "category": "ai",
+    "tags": [
+      "search",
+      "embeddings"
+    ],
+    "text": "Vector databases (Weaviate, Pinecone, Chroma): HNSW/IVF indexes, metadata filters, and hybrid search."
+  },
+  {
+    "id": 101,
+    "skill": "weaviate",
+    "category": "ai",
+    "tags": [
+      "vector-db"
+    ],
+    "text": "Weaviate vector DB: classes, hybrid BM25+vector, filters, and modules for RAG."
+  },
+  {
+    "id": 102,
+    "skill": "pinecone",
+    "category": "ai",
+    "tags": [
+      "vector-db"
+    ],
+    "text": "Pinecone managed vector DB: namespaces, upserts, filters, and high-availability indexes."
+  },
+  {
+    "id": 103,
+    "skill": "chromadb",
+    "category": "ai",
+    "tags": [
+      "vector-db"
+    ],
+    "text": "ChromaDB local vector store: collections, embeddings persistence, and fast prototyping."
+  }
+]

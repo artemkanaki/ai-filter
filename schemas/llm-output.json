@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Personel filter structure",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "department": {
+      "description": "Department filter",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$eq": {
+          "description": "Department name exact match",
+          "type": "string",
+          "maxLength": 255,
+          "minLength": 2
+        },
+        "$in": {
+          "description": "Department name match from the list",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 2
+          }
+        }
+      }
+    },
+    "role": {
+      "description": "Role filter",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$eq": {
+          "description": "Role name full match",
+          "type": "string",
+          "maxLength": 255,
+          "minLength": 2
+        },
+        "$in": {
+          "description": "Role name match from the list",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 2
+          }
+        }
+      }
+    },
+    "seniority": {
+      "description": "Seniority filter",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$eq": {
+          "description": "Seniority level exact match",
+          "type": "string",
+          "maxLength": 255,
+          "minLength": 2
+        },
+        "$in": {
+          "description": "Seniority level match from the list",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 2
+          }
+        }
+      }
+    },
+    "hireYear": {
+      "description": "Hire year filter",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$eq": {
+          "description": "Hire year exact match",
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "$gte": {
+          "description": "Min hire year",
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "$lte": {
+          "description": "Max hire year",
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2100
+        }
+      }
+    },
+    "salary": {
+      "description": "Salary filter",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$eq": {
+          "description": "Salary exact match",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000000
+        },
+        "$gte": {
+          "description": "Min salary",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000000
+        },
+        "$lte": {
+          "description": "Max salary",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000000
+        }
+      }
+    },
+    "skills": {
+      "description": "Skills filter",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "$all": {
+          "description": "Match all skills from the list",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 2
+          }
+        },
+        "$in": {
+          "description": "Match any skill from the list",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 2
+          }
+        }
+      }
+    }
+  }
+}
