@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Manual Testing",
+    "text": "Process of verifying application functionality manually without using automation tools.",
+    "normalizedName": "manual-testing"
+  },
+  {
+    "id": 2,
+    "name": "Test Case Design",
+    "text": "Creating structured test scenarios to validate requirements, workflows, and system behavior.",
+    "normalizedName": "test-case-design"
+  },
+  {
+    "id": 3,
+    "name": "Test Planning",
+    "text": "Defining testing scope, objectives, resources, and timelines for quality assurance processes.",
+    "normalizedName": "test-planning"
+  },
+  {
+    "id": 4,
+    "name": "Functional Testing",
+    "text": "Testing application features against defined specifications to ensure correct functionality.",
+    "normalizedName": "functional-testing"
+  },
+  {
+    "id": 5,
+    "name": "Regression Testing",
+    "text": "Re-testing previously working features to verify they were not broken by new changes.",
+    "normalizedName": "regression-testing"
+  },
+  {
+    "id": 6,
+    "name": "Smoke Testing",
+    "text": "Initial check to ensure critical functionalities work before deeper testing.",
+    "normalizedName": "smoke-testing"
+  },
+  {
+    "id": 7,
+    "name": "Sanity Testing",
+    "text": "Quick verification that recent bug fixes or minor changes work as intended.",
+    "normalizedName": "sanity-testing"
+  },
+  {
+    "id": 8,
+    "name": "Integration Testing",
+    "text": "Validating that different modules or services interact correctly when combined.",
+    "normalizedName": "integration-testing"
+  },
+  {
+    "id": 9,
+    "name": "System Testing",
+    "text": "Testing the complete integrated system to verify overall compliance with requirements.",
+    "normalizedName": "system-testing"
+  },
+  {
+    "id": 10,
+    "name": "User Acceptance Testing (UAT)",
+    "text": "Final testing by end users to validate that the software meets business needs.",
+    "normalizedName": "user-acceptance-testing-uat"
+  },
+  {
+    "id": 11,
+    "name": "Exploratory Testing",
+    "text": "Simultaneous learning, test design, and execution without predefined test cases.",
+    "normalizedName": "exploratory-testing"
+  },
+  {
+    "id": 12,
+    "name": "Performance Testing",
+    "text": "Measuring application responsiveness, scalability, and stability under load.",
+    "normalizedName": "performance-testing"
+  },
+  {
+    "id": 13,
+    "name": "Load Testing",
+    "text": "Assessing system performance under expected user load conditions.",
+    "normalizedName": "load-testing"
+  },
+  {
+    "id": 14,
+    "name": "Stress Testing",
+    "text": "Testing system behavior under extreme or peak load conditions.",
+    "normalizedName": "stress-testing"
+  },
+  {
+    "id": 15,
+    "name": "Security Testing",
+    "text": "Identifying vulnerabilities and ensuring data protection in applications.",
+    "normalizedName": "security-testing"
+  },
+  {
+    "id": 16,
+    "name": "Penetration Testing",
+    "text": "Simulating attacks to find and exploit potential security weaknesses.",
+    "normalizedName": "penetration-testing"
+  },
+  {
+    "id": 17,
+    "name": "Automation Testing",
+    "text": "Using scripts and tools to automatically execute test cases and validate results.",
+    "normalizedName": "automation-testing"
+  },
+  {
+    "id": 18,
+    "name": "Selenium",
+    "text": "Open-source framework for automating web browser interactions and testing.",
+    "normalizedName": "selenium"
+  },
+  {
+    "id": 19,
+    "name": "Cypress",
+    "text": "Modern end-to-end testing framework for web applications with real-time reloading.",
+    "normalizedName": "cypress"
+  },
+  {
+    "id": 20,
+    "name": "Playwright",
+    "text": "Cross-browser testing tool for automating web application UI tests.",
+    "normalizedName": "playwright"
+  },
+  {
+    "id": 21,
+    "name": "Appium",
+    "text": "Automation framework for testing native, hybrid, and mobile web applications.",
+    "normalizedName": "appium"
+  },
+  {
+    "id": 22,
+    "name": "Postman",
+    "text": "Tool for manual and automated API testing, collection management, and monitoring.",
+    "normalizedName": "postman"
+  },
+  {
+    "id": 23,
+    "name": "REST Assured",
+    "text": "Java library for automating REST API testing with simple syntax.",
+    "normalizedName": "rest-assured"
+  },
+  {
+    "id": 24,
+    "name": "SoapUI",
+    "text": "Tool for testing SOAP and REST web services through GUI or automation.",
+    "normalizedName": "soapui"
+  },
+  {
+    "id": 25,
+    "name": "TestNG",
+    "text": "Testing framework for Java supporting parallel execution and advanced configurations.",
+    "normalizedName": "testng"
+  },
+  {
+    "id": 26,
+    "name": "JUnit",
+    "text": "Java unit testing framework widely used for test automation and CI integration.",
+    "normalizedName": "junit"
+  },
+  {
+    "id": 27,
+    "name": "Pytest",
+    "text": "Python testing framework supporting fixtures, parametrization, and parallel execution.",
+    "normalizedName": "pytest"
+  },
+  {
+    "id": 28,
+    "name": "BDD (Behavior Driven Development)",
+    "text": "Testing approach using human-readable scenarios to describe expected behavior.",
+    "normalizedName": "bdd-behavior-driven-development"
+  },
+  {
+    "id": 29,
+    "name": "Cucumber",
+    "text": "BDD framework executing test cases written in Gherkin syntax.",
+    "normalizedName": "cucumber"
+  },
+  {
+    "id": 30,
+    "name": "SpecFlow",
+    "text": "BDD framework for .NET supporting readable scenario-based test automation.",
+    "normalizedName": "specflow"
+  },
+  {
+    "id": 31,
+    "name": "Continuous Testing",
+    "text": "Integrating automated tests into CI/CD pipelines for early feedback.",
+    "normalizedName": "continuous-testing"
+  },
+  {
+    "id": 32,
+    "name": "Jenkins",
+    "text": "Automation server enabling continuous integration and test execution pipelines.",
+    "normalizedName": "jenkins"
+  },
+  {
+    "id": 33,
+    "name": "GitLab CI",
+    "text": "Built-in continuous integration system for automating builds and test runs.",
+    "normalizedName": "gitlab-ci"
+  },
+  {
+    "id": 34,
+    "name": "Allure Reports",
+    "text": "Test reporting framework providing visual dashboards for automated test results.",
+    "normalizedName": "allure-reports"
+  },
+  {
+    "id": 35,
+    "name": "Test Management Tools",
+    "text": "Platforms for organizing test cases, executions, and results centrally.",
+    "normalizedName": "test-management-tools"
+  },
+  {
+    "id": 36,
+    "name": "JIRA",
+    "text": "Project management tool often integrated with QA processes for bug tracking.",
+    "normalizedName": "jira"
+  },
+  {
+    "id": 37,
+    "name": "Zephyr",
+    "text": "Test management add-on for JIRA enabling structured QA workflows.",
+    "normalizedName": "zephyr"
+  },
+  {
+    "id": 38,
+    "name": "TestRail",
+    "text": "Test management platform for designing, tracking, and reporting test cases.",
+    "normalizedName": "testrail"
+  },
+  {
+    "id": 39,
+    "name": "Bug Tracking",
+    "text": "Identifying, documenting, and managing defects found during testing.",
+    "normalizedName": "bug-tracking"
+  },
+  {
+    "id": 40,
+    "name": "Defect Lifecycle Management",
+    "text": "Tracking bug states from discovery to resolution and verification.",
+    "normalizedName": "defect-lifecycle-management"
+  },
+  {
+    "id": 41,
+    "name": "Mobile Testing",
+    "text": "Verifying functionality and performance of apps on Android and iOS devices.",
+    "normalizedName": "mobile-testing"
+  },
+  {
+    "id": 42,
+    "name": "Cross-Browser Testing",
+    "text": "Validating web application behavior across multiple browsers and devices.",
+    "normalizedName": "cross-browser-testing"
+  },
+  {
+    "id": 43,
+    "name": "Usability Testing",
+    "text": "Assessing user experience and interface intuitiveness through direct feedback.",
+    "normalizedName": "usability-testing"
+  },
+  {
+    "id": 44,
+    "name": "Accessibility Testing",
+    "text": "Ensuring applications are usable by people with disabilities using assistive technologies.",
+    "normalizedName": "accessibility-testing"
+  },
+  {
+    "id": 45,
+    "name": "API Testing",
+    "text": "Verifying correctness, performance, and security of backend APIs.",
+    "normalizedName": "api-testing"
+  },
+  {
+    "id": 46,
+    "name": "LoadRunner",
+    "text": "Enterprise tool for simulating user load and measuring application performance.",
+    "normalizedName": "loadrunner"
+  },
+  {
+    "id": 47,
+    "name": "JMeter",
+    "text": "Open-source tool for load and performance testing of APIs and web apps.",
+    "normalizedName": "jmeter"
+  },
+  {
+    "id": 48,
+    "name": "Test Data Management",
+    "text": "Creating, maintaining, and masking data sets used during test execution.",
+    "normalizedName": "test-data-management"
+  },
+  {
+    "id": 49,
+    "name": "Quality Metrics",
+    "text": "Measuring test coverage, defect density, and other KPIs for QA efficiency.",
+    "normalizedName": "quality-metrics"
+  },
+  {
+    "id": 50,
+    "name": "Root Cause Analysis",
+    "text": "Identifying underlying causes of software defects to prevent future occurrences.",
+    "normalizedName": "root-cause-analysis"
+  }
+]

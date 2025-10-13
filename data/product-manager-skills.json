@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Product Strategy",
+    "text": "Defining long-term vision, goals, and competitive positioning for a product.",
+    "normalizedName": "product-strategy"
+  },
+  {
+    "id": 2,
+    "name": "Roadmap Planning",
+    "text": "Creating and maintaining a prioritized timeline for product initiatives and releases.",
+    "normalizedName": "roadmap-planning"
+  },
+  {
+    "id": 3,
+    "name": "Market Research",
+    "text": "Collecting and analyzing market data to identify opportunities and customer needs.",
+    "normalizedName": "market-research"
+  },
+  {
+    "id": 4,
+    "name": "User Research",
+    "text": "Gathering qualitative and quantitative insights into user behavior and pain points.",
+    "normalizedName": "user-research"
+  },
+  {
+    "id": 5,
+    "name": "Competitor Analysis",
+    "text": "Evaluating competing products to identify differentiation and strategic opportunities.",
+    "normalizedName": "competitor-analysis"
+  },
+  {
+    "id": 6,
+    "name": "Customer Interviews",
+    "text": "Engaging directly with users to validate assumptions and discover unmet needs.",
+    "normalizedName": "customer-interviews"
+  },
+  {
+    "id": 7,
+    "name": "Persona Development",
+    "text": "Creating user archetypes to represent target audiences and guide product decisions.",
+    "normalizedName": "persona-development"
+  },
+  {
+    "id": 8,
+    "name": "Journey Mapping",
+    "text": "Visualizing user interactions and emotions throughout product experiences.",
+    "normalizedName": "journey-mapping"
+  },
+  {
+    "id": 9,
+    "name": "Product Discovery",
+    "text": "Exploring new opportunities through experimentation, prototyping, and customer feedback.",
+    "normalizedName": "product-discovery"
+  },
+  {
+    "id": 10,
+    "name": "MVP Definition",
+    "text": "Determining the minimum feature set needed to validate product hypotheses.",
+    "normalizedName": "mvp-definition"
+  },
+  {
+    "id": 11,
+    "name": "Feature Prioritization",
+    "text": "Ranking product initiatives based on impact, effort, and strategic alignment.",
+    "normalizedName": "feature-prioritization"
+  },
+  {
+    "id": 12,
+    "name": "Value Proposition Design",
+    "text": "Crafting clear statements explaining how a product solves user problems and delivers value.",
+    "normalizedName": "value-proposition-design"
+  },
+  {
+    "id": 13,
+    "name": "Business Model Design",
+    "text": "Developing sustainable monetization and growth strategies for a product.",
+    "normalizedName": "business-model-design"
+  },
+  {
+    "id": 14,
+    "name": "OKRs",
+    "text": "Setting measurable objectives and key results to align teams and track progress.",
+    "normalizedName": "okrs"
+  },
+  {
+    "id": 15,
+    "name": "KPI Tracking",
+    "text": "Defining and monitoring key performance indicators for product success.",
+    "normalizedName": "kpi-tracking"
+  },
+  {
+    "id": 16,
+    "name": "A/B Testing",
+    "text": "Running experiments to compare variations and measure impact on user behavior.",
+    "normalizedName": "ab-testing"
+  },
+  {
+    "id": 17,
+    "name": "Data Analysis",
+    "text": "Interpreting metrics and trends to inform product decisions and optimizations.",
+    "normalizedName": "data-analysis"
+  },
+  {
+    "id": 18,
+    "name": "SQL for Product",
+    "text": "Querying databases to analyze user data, engagement, and conversion metrics.",
+    "normalizedName": "sql-for-product"
+  },
+  {
+    "id": 19,
+    "name": "Funnel Analysis",
+    "text": "Evaluating user conversion flows to identify drop-offs and optimization opportunities.",
+    "normalizedName": "funnel-analysis"
+  },
+  {
+    "id": 20,
+    "name": "Cohort Analysis",
+    "text": "Analyzing user retention and behavior patterns over time.",
+    "normalizedName": "cohort-analysis"
+  },
+  {
+    "id": 21,
+    "name": "Product Analytics",
+    "text": "Using tools like Amplitude or Mixpanel to measure engagement and retention.",
+    "normalizedName": "product-analytics"
+  },
+  {
+    "id": 22,
+    "name": "User Feedback Analysis",
+    "text": "Synthesizing insights from reviews, surveys, and support tickets.",
+    "normalizedName": "user-feedback-analysis"
+  },
+  {
+    "id": 23,
+    "name": "Agile Methodologies",
+    "text": "Managing iterative development using Scrum or Kanban frameworks.",
+    "normalizedName": "agile-methodologies"
+  },
+  {
+    "id": 24,
+    "name": "Scrum Framework",
+    "text": "Facilitating sprints, backlog grooming, and daily stand-ups for agile teams.",
+    "normalizedName": "scrum-framework"
+  },
+  {
+    "id": 25,
+    "name": "Kanban",
+    "text": "Visualizing and optimizing workflows to improve throughput and reduce bottlenecks.",
+    "normalizedName": "kanban"
+  },
+  {
+    "id": 26,
+    "name": "Backlog Management",
+    "text": "Organizing and prioritizing user stories, features, and bugs for development.",
+    "normalizedName": "backlog-management"
+  },
+  {
+    "id": 27,
+    "name": "User Story Writing",
+    "text": "Documenting product requirements as concise, testable stories from user perspectives.",
+    "normalizedName": "user-story-writing"
+  },
+  {
+    "id": 28,
+    "name": "Acceptance Criteria Definition",
+    "text": "Specifying clear conditions for determining when a feature meets user needs.",
+    "normalizedName": "acceptance-criteria-definition"
+  },
+  {
+    "id": 29,
+    "name": "Release Planning",
+    "text": "Coordinating timelines, dependencies, and communications for product launches.",
+    "normalizedName": "release-planning"
+  },
+  {
+    "id": 30,
+    "name": "Stakeholder Management",
+    "text": "Aligning cross-functional teams and managing expectations with transparency.",
+    "normalizedName": "stakeholder-management"
+  },
+  {
+    "id": 31,
+    "name": "Cross-Functional Collaboration",
+    "text": "Working closely with engineering, design, marketing, and sales to deliver outcomes.",
+    "normalizedName": "cross-functional-collaboration"
+  },
+  {
+    "id": 32,
+    "name": "Product Documentation",
+    "text": "Maintaining specs, workflows, and decision records for transparency and consistency.",
+    "normalizedName": "product-documentation"
+  },
+  {
+    "id": 33,
+    "name": "UX/UI Fundamentals",
+    "text": "Understanding usability principles and interface design to guide user-centered decisions.",
+    "normalizedName": "uxui-fundamentals"
+  },
+  {
+    "id": 34,
+    "name": "Design Thinking",
+    "text": "Creative problem-solving process focused on empathy, ideation, and iteration.",
+    "normalizedName": "design-thinking"
+  },
+  {
+    "id": 35,
+    "name": "Prototyping",
+    "text": "Building low- or high-fidelity mockups to test ideas before full implementation.",
+    "normalizedName": "prototyping"
+  },
+  {
+    "id": 36,
+    "name": "Wireframing",
+    "text": "Creating structural blueprints of screens and interfaces to communicate ideas.",
+    "normalizedName": "wireframing"
+  },
+  {
+    "id": 37,
+    "name": "Go-to-Market Strategy",
+    "text": "Planning product launches, positioning, and customer acquisition tactics.",
+    "normalizedName": "go-to-market-strategy"
+  },
+  {
+    "id": 38,
+    "name": "Pricing Strategy",
+    "text": "Defining price points and models to maximize adoption and profitability.",
+    "normalizedName": "pricing-strategy"
+  },
+  {
+    "id": 39,
+    "name": "Customer Retention",
+    "text": "Designing strategies and features that increase engagement and long-term usage.",
+    "normalizedName": "customer-retention"
+  },
+  {
+    "id": 40,
+    "name": "Churn Analysis",
+    "text": "Identifying reasons users leave and developing strategies to retain them.",
+    "normalizedName": "churn-analysis"
+  },
+  {
+    "id": 41,
+    "name": "Product Lifecycle Management",
+    "text": "Managing product evolution from launch to maturity and sunset.",
+    "normalizedName": "product-lifecycle-management"
+  },
+  {
+    "id": 42,
+    "name": "Competitor Benchmarking",
+    "text": "Evaluating competitors’ metrics, pricing, and features for market positioning.",
+    "normalizedName": "competitor-benchmarking"
+  },
+  {
+    "id": 43,
+    "name": "Story Mapping",
+    "text": "Visual technique to organize features around user journeys and priorities.",
+    "normalizedName": "story-mapping"
+  },
+  {
+    "id": 44,
+    "name": "Risk Management",
+    "text": "Identifying and mitigating risks that may impact product delivery or adoption.",
+    "normalizedName": "risk-management"
+  },
+  {
+    "id": 45,
+    "name": "Communication Skills",
+    "text": "Clearly conveying vision, priorities, and updates across teams and stakeholders.",
+    "normalizedName": "communication-skills"
+  },
+  {
+    "id": 46,
+    "name": "Presentation Skills",
+    "text": "Delivering compelling updates and proposals to executives, investors, or clients.",
+    "normalizedName": "presentation-skills"
+  },
+  {
+    "id": 47,
+    "name": "Conflict Resolution",
+    "text": "Navigating disagreements and aligning teams toward common product goals.",
+    "normalizedName": "conflict-resolution"
+  },
+  {
+    "id": 48,
+    "name": "Time Management",
+    "text": "Balancing priorities and deadlines across multiple product initiatives.",
+    "normalizedName": "time-management"
+  },
+  {
+    "id": 49,
+    "name": "Leadership",
+    "text": "Inspiring and guiding cross-functional teams toward delivering business outcomes.",
+    "normalizedName": "leadership"
+  },
+  {
+    "id": 50,
+    "name": "Data-Informed Decision Making",
+    "text": "Balancing intuition and analytics to make evidence-based product decisions.",
+    "normalizedName": "data-informed-decision-making"
+  }
+]

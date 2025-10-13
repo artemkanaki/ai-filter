@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Node.js",
+    "text": "JavaScript runtime built on Chrome’s V8 engine for building scalable network and server-side applications.",
+    "normalizedName": "nodejs"
+  },
+  {
+    "id": 2,
+    "name": "TypeScript",
+    "text": "Typed superset of JavaScript improving maintainability and tooling for backend applications.",
+    "normalizedName": "typescript"
+  },
+  {
+    "id": 3,
+    "name": "Express.js",
+    "text": "Minimalist Node.js framework for building web applications and APIs using middleware.",
+    "normalizedName": "expressjs"
+  },
+  {
+    "id": 4,
+    "name": "NestJS",
+    "text": "Progressive Node.js framework for building efficient, modular, and scalable server-side applications.",
+    "normalizedName": "nestjs"
+  },
+  {
+    "id": 5,
+    "name": "Fastify",
+    "text": "High-performance Node.js web framework focused on speed and low overhead.",
+    "normalizedName": "fastify"
+  },
+  {
+    "id": 6,
+    "name": "Python",
+    "text": "High-level programming language used for backend development, automation, and APIs.",
+    "normalizedName": "python"
+  },
+  {
+    "id": 7,
+    "name": "Django",
+    "text": "Python framework for rapid web development with ORM, admin interface, and built-in security features.",
+    "normalizedName": "django"
+  },
+  {
+    "id": 8,
+    "name": "Flask",
+    "text": "Lightweight Python framework for building simple and flexible REST APIs.",
+    "normalizedName": "flask"
+  },
+  {
+    "id": 9,
+    "name": "Java",
+    "text": "Object-oriented programming language commonly used for enterprise-scale backend systems.",
+    "normalizedName": "java"
+  },
+  {
+    "id": 10,
+    "name": "Spring Boot",
+    "text": "Java framework simplifying configuration and deployment of production-ready microservices.",
+    "normalizedName": "spring-boot"
+  },
+  {
+    "id": 11,
+    "name": "Kotlin",
+    "text": "Modern JVM language often used for backend services with concise syntax and null-safety features.",
+    "normalizedName": "kotlin"
+  },
+  {
+    "id": 12,
+    "name": "Go",
+    "text": "Compiled programming language designed for concurrency, simplicity, and high-performance backend systems.",
+    "normalizedName": "go"
+  },
+  {
+    "id": 13,
+    "name": "Rust",
+    "text": "Systems programming language emphasizing safety, concurrency, and performance in backend applications.",
+    "normalizedName": "rust"
+  },
+  {
+    "id": 14,
+    "name": "PHP",
+    "text": "Scripting language widely used for server-side web development and CMS systems.",
+    "normalizedName": "php"
+  },
+  {
+    "id": 15,
+    "name": "Laravel",
+    "text": "PHP framework offering expressive syntax, routing, ORM, and built-in authentication.",
+    "normalizedName": "laravel"
+  },
+  {
+    "id": 16,
+    "name": "Ruby on Rails",
+    "text": "Ruby framework that emphasizes convention over configuration for rapid web development.",
+    "normalizedName": "ruby-on-rails"
+  },
+  {
+    "id": 17,
+    "name": "C#",
+    "text": "Object-oriented language used for building backend systems on the .NET platform.",
+    "normalizedName": "c"
+  },
+  {
+    "id": 18,
+    "name": ".NET Core",
+    "text": "Cross-platform framework for building modern, scalable web and API applications with C#.",
+    "normalizedName": "net-core"
+  },
+  {
+    "id": 19,
+    "name": "PostgreSQL",
+    "text": "Advanced open-source relational database with support for JSON, indexing, and strong ACID compliance.",
+    "normalizedName": "postgresql"
+  },
+  {
+    "id": 20,
+    "name": "MySQL",
+    "text": "Widely used open-source relational database known for reliability and ease of use.",
+    "normalizedName": "mysql"
+  },
+  {
+    "id": 21,
+    "name": "MongoDB",
+    "text": "NoSQL document database storing data in flexible JSON-like documents.",
+    "normalizedName": "mongodb"
+  },
+  {
+    "id": 22,
+    "name": "Redis",
+    "text": "In-memory data structure store used for caching, session management, and pub/sub systems.",
+    "normalizedName": "redis"
+  },
+  {
+    "id": 23,
+    "name": "Elasticsearch",
+    "text": "Search and analytics engine optimized for full-text search and log analysis.",
+    "normalizedName": "elasticsearch"
+  },
+  {
+    "id": 24,
+    "name": "GraphQL",
+    "text": "API query language enabling clients to request only the data they need.",
+    "normalizedName": "graphql"
+  },
+  {
+    "id": 25,
+    "name": "REST APIs",
+    "text": "Architectural approach using HTTP methods and JSON for client-server communication.",
+    "normalizedName": "rest-apis"
+  },
+  {
+    "id": 26,
+    "name": "gRPC",
+    "text": "High-performance RPC framework using Protocol Buffers for efficient communication between microservices.",
+    "normalizedName": "grpc"
+  },
+  {
+    "id": 27,
+    "name": "Message Queues",
+    "text": "Systems enabling asynchronous communication between services through message brokers.",
+    "normalizedName": "message-queues"
+  },
+  {
+    "id": 28,
+    "name": "RabbitMQ",
+    "text": "Message broker implementing AMQP protocol for reliable message delivery.",
+    "normalizedName": "rabbitmq"
+  },
+  {
+    "id": 29,
+    "name": "Kafka",
+    "text": "Distributed streaming platform for building real-time data pipelines and event-driven systems.",
+    "normalizedName": "kafka"
+  },
+  {
+    "id": 30,
+    "name": "Microservices Architecture",
+    "text": "Design approach dividing applications into small, independent services communicating over APIs.",
+    "normalizedName": "microservices-architecture"
+  },
+  {
+    "id": 31,
+    "name": "Domain-Driven Design",
+    "text": "Architectural pattern focusing on modeling business domains and bounded contexts in code.",
+    "normalizedName": "domain-driven-design"
+  },
+  {
+    "id": 32,
+    "name": "Hexagonal Architecture",
+    "text": "Pattern separating business logic from external systems via ports and adapters.",
+    "normalizedName": "hexagonal-architecture"
+  },
+  {
+    "id": 33,
+    "name": "CQRS",
+    "text": "Pattern separating read and write operations into distinct models for scalability and clarity.",
+    "normalizedName": "cqrs"
+  },
+  {
+    "id": 34,
+    "name": "Event Sourcing",
+    "text": "Technique storing system state as a sequence of immutable domain events.",
+    "normalizedName": "event-sourcing"
+  },
+  {
+    "id": 35,
+    "name": "Authentication",
+    "text": "Mechanisms for verifying user identity using credentials, tokens, or OAuth.",
+    "normalizedName": "authentication"
+  },
+  {
+    "id": 36,
+    "name": "Authorization",
+    "text": "Process of granting or denying access to resources based on roles and permissions.",
+    "normalizedName": "authorization"
+  },
+  {
+    "id": 37,
+    "name": "JWT",
+    "text": "Compact token format used for securely transmitting authentication data between parties.",
+    "normalizedName": "jwt"
+  },
+  {
+    "id": 38,
+    "name": "OAuth2",
+    "text": "Authorization framework for delegating user access without sharing credentials.",
+    "normalizedName": "oauth2"
+  },
+  {
+    "id": 39,
+    "name": "API Gateway",
+    "text": "Service that routes, authenticates, and rate-limits API requests across backend microservices.",
+    "normalizedName": "api-gateway"
+  },
+  {
+    "id": 40,
+    "name": "Caching Strategies",
+    "text": "Techniques for improving performance by temporarily storing frequently accessed data.",
+    "normalizedName": "caching-strategies"
+  },
+  {
+    "id": 41,
+    "name": "Load Balancing",
+    "text": "Distributing incoming traffic across multiple servers to ensure reliability and scalability.",
+    "normalizedName": "load-balancing"
+  },
+  {
+    "id": 42,
+    "name": "Docker",
+    "text": "Containerization platform for packaging applications and dependencies into isolated environments.",
+    "normalizedName": "docker"
+  },
+  {
+    "id": 43,
+    "name": "Kubernetes",
+    "text": "Container orchestration system automating deployment, scaling, and management of containerized applications.",
+    "normalizedName": "kubernetes"
+  },
+  {
+    "id": 44,
+    "name": "CI/CD Pipelines",
+    "text": "Automated workflows for continuous integration, testing, and deployment of backend applications.",
+    "normalizedName": "cicd-pipelines"
+  },
+  {
+    "id": 45,
+    "name": "Logging and Monitoring",
+    "text": "Collecting and analyzing logs and metrics to observe system health and performance.",
+    "normalizedName": "logging-and-monitoring"
+  },
+  {
+    "id": 46,
+    "name": "Prometheus",
+    "text": "Monitoring system and time-series database for collecting metrics from services.",
+    "normalizedName": "prometheus"
+  },
+  {
+    "id": 47,
+    "name": "Grafana",
+    "text": "Visualization platform for dashboards and observability based on time-series data.",
+    "normalizedName": "grafana"
+  },
+  {
+    "id": 48,
+    "name": "Testing and TDD",
+    "text": "Writing automated tests before implementation to ensure correctness and maintainability.",
+    "normalizedName": "testing-and-tdd"
+  },
+  {
+    "id": 49,
+    "name": "Performance Optimization",
+    "text": "Improving backend speed, scalability, and resource efficiency through profiling and tuning.",
+    "normalizedName": "performance-optimization"
+  },
+  {
+    "id": 50,
+    "name": "Security Best Practices",
+    "text": "Implementing measures to protect backend systems against common vulnerabilities and attacks.",
+    "normalizedName": "security-best-practices"
+  }
+]

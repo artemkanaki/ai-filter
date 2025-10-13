@@ -2,7 +2,7 @@ import OpenAI from 'openai';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 
-import { NER_PROMPT_V1, MODEL_NAME, SEARCH_SKILLS } from './constants';
+import { NER_PROMPT_V2, MODEL_NAME, SEARCH_SKILLS } from './constants';
 import { SkillDb } from '../skill-db';
 import * as schema from '../../../schemas/llm-output.json';
 
@@ -93,7 +93,23 @@ export class FilterChatAdapter {
         const filter = response.choices[0]?.message?.content ?? '{}';
 
         // guardrail: validate output
-        const isValid = validator.validate(schema, JSON.parse(filter));
+        let parsedFilter: any;
+        try {
+          parsedFilter = JSON.parse(filter);
+        } catch (err) {
+          console.warn('WARN: output is not valid JSON', err);
+
+          this.context.push({
+            role: 'developer',
+            content: [
+              { type: 'text', text: 'The output you provided is not valid JSON. Please correct it.' },
+              { type: 'text', text: 'Please provide only the corrected output without any additional explanations or comments.' },
+            ]
+          });
+          continue;
+        }
+
+        const isValid = validator.validate(schema, parsedFilter);
         if (!isValid) {
           console.warn('WARN: output validation failed', validator.errors);
 
@@ -121,7 +137,7 @@ export class FilterChatAdapter {
   private initializeContext(userMessage: string) {
     this.context.push({
       role: 'system',
-      content: NER_PROMPT_V1,
+      content: NER_PROMPT_V2,
     }, {
       role: 'user',
       content: [
@@ -148,9 +164,9 @@ export class FilterChatAdapter {
         if (query) {
           const skills = await this.skillDb.querySkills(query);
 
-          console.log(`DEBUG: ${SEARCH_SKILLS.function.name} found ${skills.length} matches`);
+          console.log(`DEBUG: ${SEARCH_SKILLS.function.name} found ${skills.length} matches: ${skills.join(', ')}`);
 
-          return JSON.stringify({ skills: skills.map(s => s.skill) });
+          return JSON.stringify({ skills });
         } else {
           // track how often this happens and plan a solution based on the findings
           console.warn(`WARN: ${SEARCH_SKILLS.function.name} called without a query`);

@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "HTML5",
+    "text": "Core markup language for structuring web content using semantic elements and modern accessibility standards.",
+    "normalizedName": "html5"
+  },
+  {
+    "id": 2,
+    "name": "CSS3",
+    "text": "Style sheet language for controlling layout, colors, animations, and visual presentation of web pages.",
+    "normalizedName": "css3"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript",
+    "text": "Primary scripting language for web interactivity, event handling, and client-side logic.",
+    "normalizedName": "javascript"
+  },
+  {
+    "id": 4,
+    "name": "TypeScript",
+    "text": "Typed superset of JavaScript that adds static typing and advanced tooling support for large-scale applications.",
+    "normalizedName": "typescript"
+  },
+  {
+    "id": 5,
+    "name": "React",
+    "text": "JavaScript library for building dynamic user interfaces using components and a virtual DOM.",
+    "normalizedName": "react"
+  },
+  {
+    "id": 6,
+    "name": "Next.js",
+    "text": "React framework for server-side rendering, static site generation, and optimized web performance.",
+    "normalizedName": "nextjs"
+  },
+  {
+    "id": 7,
+    "name": "Vue.js",
+    "text": "Progressive JavaScript framework for building reactive user interfaces and single-page applications.",
+    "normalizedName": "vuejs"
+  },
+  {
+    "id": 8,
+    "name": "Angular",
+    "text": "Full-featured front-end framework for building scalable single-page applications with strong typing and dependency injection.",
+    "normalizedName": "angular"
+  },
+  {
+    "id": 9,
+    "name": "Svelte",
+    "text": "Modern compiler-based framework that converts components into optimized vanilla JavaScript at build time.",
+    "normalizedName": "svelte"
+  },
+  {
+    "id": 10,
+    "name": "Redux",
+    "text": "State management library for predictable state updates in JavaScript applications.",
+    "normalizedName": "redux"
+  },
+  {
+    "id": 11,
+    "name": "MobX",
+    "text": "Reactive state management library enabling observable state and automatic UI synchronization.",
+    "normalizedName": "mobx"
+  },
+  {
+    "id": 12,
+    "name": "React Query",
+    "text": "Data-fetching and caching library simplifying asynchronous state and API synchronization in React apps.",
+    "normalizedName": "react-query"
+  },
+  {
+    "id": 13,
+    "name": "GraphQL",
+    "text": "Query language for APIs that enables precise data fetching and efficient client-server communication.",
+    "normalizedName": "graphql"
+  },
+  {
+    "id": 14,
+    "name": "REST APIs",
+    "text": "Architectural style for building web services through standardized HTTP methods and JSON payloads.",
+    "normalizedName": "rest-apis"
+  },
+  {
+    "id": 15,
+    "name": "Webpack",
+    "text": "Module bundler for compiling, optimizing, and managing JavaScript, CSS, and other assets.",
+    "normalizedName": "webpack"
+  },
+  {
+    "id": 16,
+    "name": "Vite",
+    "text": "Next-generation build tool offering fast development server and optimized production bundling.",
+    "normalizedName": "vite"
+  },
+  {
+    "id": 17,
+    "name": "Babel",
+    "text": "JavaScript compiler that enables using next-generation ECMAScript features in older browsers.",
+    "normalizedName": "babel"
+  },
+  {
+    "id": 18,
+    "name": "Tailwind CSS",
+    "text": "Utility-first CSS framework for rapidly building modern, responsive designs without leaving HTML.",
+    "normalizedName": "tailwind-css"
+  },
+  {
+    "id": 19,
+    "name": "Sass",
+    "text": "CSS preprocessor adding variables, nesting, and mixins for maintainable style management.",
+    "normalizedName": "sass"
+  },
+  {
+    "id": 20,
+    "name": "Styled Components",
+    "text": "Library enabling component-level styling in React using tagged template literals.",
+    "normalizedName": "styled-components"
+  },
+  {
+    "id": 21,
+    "name": "Chakra UI",
+    "text": "React component library focused on accessibility and theme customization.",
+    "normalizedName": "chakra-ui"
+  },
+  {
+    "id": 22,
+    "name": "Material UI",
+    "text": "React component library implementing Google's Material Design guidelines.",
+    "normalizedName": "material-ui"
+  },
+  {
+    "id": 23,
+    "name": "Responsive Design",
+    "text": "Technique ensuring web layouts adapt seamlessly across devices and screen sizes.",
+    "normalizedName": "responsive-design"
+  },
+  {
+    "id": 24,
+    "name": "Accessibility (a11y)",
+    "text": "Design and development practices to ensure usability for people with disabilities.",
+    "normalizedName": "accessibility-a11y"
+  },
+  {
+    "id": 25,
+    "name": "Cross-Browser Compatibility",
+    "text": "Ensuring consistent application behavior across different web browsers and versions.",
+    "normalizedName": "cross-browser-compatibility"
+  },
+  {
+    "id": 26,
+    "name": "Progressive Web Apps",
+    "text": "Web applications that provide offline capability, push notifications, and native-like performance.",
+    "normalizedName": "progressive-web-apps"
+  },
+  {
+    "id": 27,
+    "name": "Service Workers",
+    "text": "Scripts enabling caching, offline access, and background sync for web apps.",
+    "normalizedName": "service-workers"
+  },
+  {
+    "id": 28,
+    "name": "Web Components",
+    "text": "Reusable encapsulated UI elements built using the Custom Elements API and Shadow DOM.",
+    "normalizedName": "web-components"
+  },
+  {
+    "id": 29,
+    "name": "DOM Manipulation",
+    "text": "Techniques for dynamically modifying and interacting with HTML elements in the document object model.",
+    "normalizedName": "dom-manipulation"
+  },
+  {
+    "id": 30,
+    "name": "Event Handling",
+    "text": "Managing and responding to user or system-generated events in the browser.",
+    "normalizedName": "event-handling"
+  },
+  {
+    "id": 31,
+    "name": "Testing Library",
+    "text": "Framework for testing React components focusing on user behavior rather than implementation details.",
+    "normalizedName": "testing-library"
+  },
+  {
+    "id": 32,
+    "name": "Jest",
+    "text": "JavaScript testing framework for unit, integration, and snapshot testing.",
+    "normalizedName": "jest"
+  },
+  {
+    "id": 33,
+    "name": "Cypress",
+    "text": "End-to-end testing framework for validating frontend applications through browser automation.",
+    "normalizedName": "cypress"
+  },
+  {
+    "id": 34,
+    "name": "Playwright",
+    "text": "Modern end-to-end testing library supporting multiple browsers with rich automation APIs.",
+    "normalizedName": "playwright"
+  },
+  {
+    "id": 35,
+    "name": "Performance Optimization",
+    "text": "Techniques to reduce load time and improve runtime efficiency of web applications.",
+    "normalizedName": "performance-optimization"
+  },
+  {
+    "id": 36,
+    "name": "Core Web Vitals",
+    "text": "Set of Google metrics measuring user experience through loading, interactivity, and visual stability.",
+    "normalizedName": "core-web-vitals"
+  },
+  {
+    "id": 37,
+    "name": "SEO Basics",
+    "text": "Frontend techniques for improving search engine discoverability and ranking of web pages.",
+    "normalizedName": "seo-basics"
+  },
+  {
+    "id": 38,
+    "name": "WebSockets",
+    "text": "Protocol enabling real-time, bi-directional communication between client and server.",
+    "normalizedName": "websockets"
+  },
+  {
+    "id": 39,
+    "name": "Internationalization (i18n)",
+    "text": "Adapting UI text, formatting, and content to multiple languages and locales.",
+    "normalizedName": "internationalization-i18n"
+  },
+  {
+    "id": 40,
+    "name": "Localization (l10n)",
+    "text": "Implementing region-specific translations, formats, and cultural adjustments in interfaces.",
+    "normalizedName": "localization-l10n"
+  },
+  {
+    "id": 41,
+    "name": "Design Systems",
+    "text": "Reusable set of UI components, tokens, and guidelines for consistent visual identity.",
+    "normalizedName": "design-systems"
+  },
+  {
+    "id": 42,
+    "name": "Figma",
+    "text": "Collaborative design tool used for creating and prototyping user interfaces.",
+    "normalizedName": "figma"
+  },
+  {
+    "id": 43,
+    "name": "UI/UX Principles",
+    "text": "Best practices for designing intuitive, efficient, and visually appealing interfaces.",
+    "normalizedName": "uiux-principles"
+  },
+  {
+    "id": 44,
+    "name": "Micro Frontends",
+    "text": "Architectural approach that decomposes large frontends into independently deployable modules.",
+    "normalizedName": "micro-frontends"
+  },
+  {
+    "id": 45,
+    "name": "Static Site Generation",
+    "text": "Technique for pre-rendering HTML at build time for faster load and better SEO.",
+    "normalizedName": "static-site-generation"
+  },
+  {
+    "id": 46,
+    "name": "Server-Side Rendering",
+    "text": "Generating HTML on the server to improve performance and SEO before sending it to the client.",
+    "normalizedName": "server-side-rendering"
+  },
+  {
+    "id": 47,
+    "name": "State Machines (XState)",
+    "text": "Modeling UI behavior and transitions using finite-state machine patterns.",
+    "normalizedName": "state-machines-xstate"
+  },
+  {
+    "id": 48,
+    "name": "Web Animations API",
+    "text": "Native browser API for creating smooth, programmable animations on web elements.",
+    "normalizedName": "web-animations-api"
+  },
+  {
+    "id": 49,
+    "name": "Canvas API",
+    "text": "Low-level API for rendering 2D graphics and visualizations directly in the browser.",
+    "normalizedName": "canvas-api"
+  },
+  {
+    "id": 50,
+    "name": "WebGL",
+    "text": "JavaScript API for rendering interactive 2D and 3D graphics using the GPU.",
+    "normalizedName": "webgl"
+  }
+]

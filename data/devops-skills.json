@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Linux Administration",
+    "text": "Managing and configuring Linux servers, file systems, and system processes for production environments.",
+    "normalizedName": "linux-administration"
+  },
+  {
+    "id": 2,
+    "name": "Bash Scripting",
+    "text": "Automating server operations and workflows using shell scripts and command-line utilities.",
+    "normalizedName": "bash-scripting"
+  },
+  {
+    "id": 3,
+    "name": "CI/CD Pipelines",
+    "text": "Automated workflows for building, testing, and deploying software continuously.",
+    "normalizedName": "cicd-pipelines"
+  },
+  {
+    "id": 4,
+    "name": "Jenkins",
+    "text": "Open-source automation server for implementing and orchestrating CI/CD pipelines.",
+    "normalizedName": "jenkins"
+  },
+  {
+    "id": 5,
+    "name": "GitLab CI",
+    "text": "Integrated CI/CD system within GitLab for automating code testing and deployment.",
+    "normalizedName": "gitlab-ci"
+  },
+  {
+    "id": 6,
+    "name": "GitHub Actions",
+    "text": "CI/CD automation platform for building, testing, and deploying projects directly from GitHub.",
+    "normalizedName": "github-actions"
+  },
+  {
+    "id": 7,
+    "name": "Docker",
+    "text": "Containerization platform for packaging applications and dependencies into isolated, portable environments.",
+    "normalizedName": "docker"
+  },
+  {
+    "id": 8,
+    "name": "Docker Compose",
+    "text": "Tool for defining and managing multi-container Docker applications using YAML files.",
+    "normalizedName": "docker-compose"
+  },
+  {
+    "id": 9,
+    "name": "Kubernetes",
+    "text": "Container orchestration system automating deployment, scaling, and management of containerized applications.",
+    "normalizedName": "kubernetes"
+  },
+  {
+    "id": 10,
+    "name": "Helm",
+    "text": "Package manager for Kubernetes used to deploy and manage complex applications via charts.",
+    "normalizedName": "helm"
+  },
+  {
+    "id": 11,
+    "name": "Terraform",
+    "text": "Infrastructure as Code tool for provisioning and managing cloud resources declaratively.",
+    "normalizedName": "terraform"
+  },
+  {
+    "id": 12,
+    "name": "Ansible",
+    "text": "Automation tool for configuration management, deployment, and orchestration via YAML playbooks.",
+    "normalizedName": "ansible"
+  },
+  {
+    "id": 13,
+    "name": "Puppet",
+    "text": "Configuration management tool for automating infrastructure provisioning and policy enforcement.",
+    "normalizedName": "puppet"
+  },
+  {
+    "id": 14,
+    "name": "Chef",
+    "text": "Automation platform managing infrastructure as code through recipes and cookbooks.",
+    "normalizedName": "chef"
+  },
+  {
+    "id": 15,
+    "name": "AWS",
+    "text": "Amazon Web Services cloud platform providing scalable compute, storage, and network services.",
+    "normalizedName": "aws"
+  },
+  {
+    "id": 16,
+    "name": "Azure",
+    "text": "Microsoft cloud platform offering compute, storage, and DevOps integration services.",
+    "normalizedName": "azure"
+  },
+  {
+    "id": 17,
+    "name": "Google Cloud Platform",
+    "text": "Cloud computing platform for hosting, analytics, and scalable deployments.",
+    "normalizedName": "google-cloud-platform"
+  },
+  {
+    "id": 18,
+    "name": "CloudFormation",
+    "text": "AWS service for modeling and provisioning resources via infrastructure templates.",
+    "normalizedName": "cloudformation"
+  },
+  {
+    "id": 19,
+    "name": "Bash & CLI Tools",
+    "text": "Using command-line utilities for monitoring, automation, and system management.",
+    "normalizedName": "bash-cli-tools"
+  },
+  {
+    "id": 20,
+    "name": "Monitoring and Observability",
+    "text": "Tracking application performance and system health using metrics, logs, and traces.",
+    "normalizedName": "monitoring-and-observability"
+  },
+  {
+    "id": 21,
+    "name": "Prometheus",
+    "text": "Monitoring system and time-series database for collecting and querying metrics.",
+    "normalizedName": "prometheus"
+  },
+  {
+    "id": 22,
+    "name": "Grafana",
+    "text": "Visualization platform for building dashboards and analyzing time-series data.",
+    "normalizedName": "grafana"
+  },
+  {
+    "id": 23,
+    "name": "ELK Stack",
+    "text": "Elasticsearch, Logstash, and Kibana stack for centralized logging and analytics.",
+    "normalizedName": "elk-stack"
+  },
+  {
+    "id": 24,
+    "name": "Fluentd",
+    "text": "Data collector for unifying logs and sending them to various storage backends.",
+    "normalizedName": "fluentd"
+  },
+  {
+    "id": 25,
+    "name": "Jaeger",
+    "text": "Distributed tracing system for analyzing request flows across microservices.",
+    "normalizedName": "jaeger"
+  },
+  {
+    "id": 26,
+    "name": "OpenTelemetry",
+    "text": "Standardized observability framework for collecting metrics, logs, and traces.",
+    "normalizedName": "opentelemetry"
+  },
+  {
+    "id": 27,
+    "name": "Load Balancing",
+    "text": "Distributing incoming network traffic across multiple servers for performance and reliability.",
+    "normalizedName": "load-balancing"
+  },
+  {
+    "id": 28,
+    "name": "Nginx",
+    "text": "High-performance web server and reverse proxy for load balancing and caching.",
+    "normalizedName": "nginx"
+  },
+  {
+    "id": 29,
+    "name": "HAProxy",
+    "text": "Open-source load balancer and proxy for TCP and HTTP applications.",
+    "normalizedName": "haproxy"
+  },
+  {
+    "id": 30,
+    "name": "Reverse Proxy",
+    "text": "Intermediary server that handles client requests and forwards them to backend services.",
+    "normalizedName": "reverse-proxy"
+  },
+  {
+    "id": 31,
+    "name": "Networking Fundamentals",
+    "text": "Understanding IP addressing, DNS, routing, and protocols essential for infrastructure management.",
+    "normalizedName": "networking-fundamentals"
+  },
+  {
+    "id": 32,
+    "name": "Security Hardening",
+    "text": "Applying best practices to secure systems, containers, and networks against vulnerabilities.",
+    "normalizedName": "security-hardening"
+  },
+  {
+    "id": 33,
+    "name": "TLS/SSL Management",
+    "text": "Implementing and maintaining secure HTTPS connections and certificates.",
+    "normalizedName": "tlsssl-management"
+  },
+  {
+    "id": 34,
+    "name": "Secrets Management",
+    "text": "Safely storing and rotating sensitive credentials using tools like Vault or AWS Secrets Manager.",
+    "normalizedName": "secrets-management"
+  },
+  {
+    "id": 35,
+    "name": "Infrastructure as Code",
+    "text": "Defining and provisioning infrastructure using version-controlled, declarative configuration files.",
+    "normalizedName": "infrastructure-as-code"
+  },
+  {
+    "id": 36,
+    "name": "Service Mesh",
+    "text": "Layer for managing service-to-service communication, observability, and security in microservices.",
+    "normalizedName": "service-mesh"
+  },
+  {
+    "id": 37,
+    "name": "Istio",
+    "text": "Popular service mesh providing traffic management, telemetry, and security features for Kubernetes.",
+    "normalizedName": "istio"
+  },
+  {
+    "id": 38,
+    "name": "ArgoCD",
+    "text": "GitOps tool for continuous delivery and Kubernetes configuration synchronization.",
+    "normalizedName": "argocd"
+  },
+  {
+    "id": 39,
+    "name": "FluxCD",
+    "text": "GitOps operator automating deployments from Git repositories to Kubernetes clusters.",
+    "normalizedName": "fluxcd"
+  },
+  {
+    "id": 40,
+    "name": "GitOps",
+    "text": "Operating model using Git as the single source of truth for deployment automation.",
+    "normalizedName": "gitops"
+  },
+  {
+    "id": 41,
+    "name": "Blue-Green Deployment",
+    "text": "Deployment strategy that minimizes downtime by switching traffic between two environments.",
+    "normalizedName": "blue-green-deployment"
+  },
+  {
+    "id": 42,
+    "name": "Canary Releases",
+    "text": "Gradual rollout strategy for testing new releases with a small subset of users.",
+    "normalizedName": "canary-releases"
+  },
+  {
+    "id": 43,
+    "name": "Rollback Strategies",
+    "text": "Procedures for reverting to previous stable versions in case of deployment failures.",
+    "normalizedName": "rollback-strategies"
+  },
+  {
+    "id": 44,
+    "name": "Auto Scaling",
+    "text": "Automatically adjusting resources based on load and performance metrics.",
+    "normalizedName": "auto-scaling"
+  },
+  {
+    "id": 45,
+    "name": "Backup and Disaster Recovery",
+    "text": "Ensuring data integrity and availability through regular backups and recovery planning.",
+    "normalizedName": "backup-and-disaster-recovery"
+  },
+  {
+    "id": 46,
+    "name": "Incident Management",
+    "text": "Processes for detecting, diagnosing, and resolving system outages or performance issues.",
+    "normalizedName": "incident-management"
+  },
+  {
+    "id": 47,
+    "name": "Cost Optimization",
+    "text": "Reducing cloud expenses through efficient resource allocation and monitoring.",
+    "normalizedName": "cost-optimization"
+  },
+  {
+    "id": 48,
+    "name": "Logging Best Practices",
+    "text": "Establishing structured, contextual, and centralized logging across distributed systems.",
+    "normalizedName": "logging-best-practices"
+  },
+  {
+    "id": 49,
+    "name": "Performance Profiling",
+    "text": "Analyzing system resource usage to identify and resolve performance bottlenecks.",
+    "normalizedName": "performance-profiling"
+  },
+  {
+    "id": 50,
+    "name": "Continuous Monitoring",
+    "text": "Ongoing observation of infrastructure and applications to ensure uptime, stability, and security.",
+    "normalizedName": "continuous-monitoring"
+  }
+]

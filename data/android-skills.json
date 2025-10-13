@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Kotlin",
+    "text": "Modern programming language for Android development emphasizing conciseness, null safety, and interoperability with Java.",
+    "normalizedName": "kotlin"
+  },
+  {
+    "id": 2,
+    "name": "Java",
+    "text": "Object-oriented language historically used for Android apps and backend development on the JVM.",
+    "normalizedName": "java"
+  },
+  {
+    "id": 3,
+    "name": "Android Studio",
+    "text": "Official IDE for Android development providing code editing, debugging, and profiling tools.",
+    "normalizedName": "android-studio"
+  },
+  {
+    "id": 4,
+    "name": "Jetpack Compose",
+    "text": "Declarative UI toolkit for building native Android interfaces with reactive state management.",
+    "normalizedName": "jetpack-compose"
+  },
+  {
+    "id": 5,
+    "name": "XML Layouts",
+    "text": "Traditional method for defining Android UI structure and view hierarchy in XML files.",
+    "normalizedName": "xml-layouts"
+  },
+  {
+    "id": 6,
+    "name": "View Binding",
+    "text": "Feature that generates binding classes to simplify view references in code.",
+    "normalizedName": "view-binding"
+  },
+  {
+    "id": 7,
+    "name": "Data Binding",
+    "text": "Library for binding UI components directly to data sources using declarative syntax.",
+    "normalizedName": "data-binding"
+  },
+  {
+    "id": 8,
+    "name": "Activities and Fragments",
+    "text": "Core Android components representing app screens and reusable UI sections.",
+    "normalizedName": "activities-and-fragments"
+  },
+  {
+    "id": 9,
+    "name": "RecyclerView",
+    "text": "Efficient view for displaying scrollable lists of data using view holders and adapters.",
+    "normalizedName": "recyclerview"
+  },
+  {
+    "id": 10,
+    "name": "ViewModel",
+    "text": "Architecture component managing UI-related data lifecycle-aware to configuration changes.",
+    "normalizedName": "viewmodel"
+  },
+  {
+    "id": 11,
+    "name": "LiveData",
+    "text": "Observable data holder class that updates UI automatically when data changes.",
+    "normalizedName": "livedata"
+  },
+  {
+    "id": 12,
+    "name": "StateFlow and SharedFlow",
+    "text": "Kotlin Flow-based APIs for reactive state and event emission.",
+    "normalizedName": "stateflow-and-sharedflow"
+  },
+  {
+    "id": 13,
+    "name": "Coroutines",
+    "text": "Kotlin feature for simplifying asynchronous and concurrent programming.",
+    "normalizedName": "coroutines"
+  },
+  {
+    "id": 14,
+    "name": "Flow",
+    "text": "Reactive streams API in Kotlin for managing asynchronous data sequences.",
+    "normalizedName": "flow"
+  },
+  {
+    "id": 15,
+    "name": "Room Database",
+    "text": "Jetpack library providing an abstraction layer over SQLite for local data persistence.",
+    "normalizedName": "room-database"
+  },
+  {
+    "id": 16,
+    "name": "SQLite",
+    "text": "Lightweight relational database engine for on-device data storage.",
+    "normalizedName": "sqlite"
+  },
+  {
+    "id": 17,
+    "name": "Realm",
+    "text": "Mobile database offering fast and easy local storage for complex objects.",
+    "normalizedName": "realm"
+  },
+  {
+    "id": 18,
+    "name": "DataStore",
+    "text": "Modern key-value storage solution replacing SharedPreferences for small persistent data.",
+    "normalizedName": "datastore"
+  },
+  {
+    "id": 19,
+    "name": "Networking",
+    "text": "Building network requests and managing APIs using libraries like Retrofit or Ktor.",
+    "normalizedName": "networking"
+  },
+  {
+    "id": 20,
+    "name": "Retrofit",
+    "text": "Type-safe HTTP client for Android simplifying API communication and data parsing.",
+    "normalizedName": "retrofit"
+  },
+  {
+    "id": 21,
+    "name": "OkHttp",
+    "text": "HTTP client powering network calls with connection pooling, caching, and interceptors.",
+    "normalizedName": "okhttp"
+  },
+  {
+    "id": 22,
+    "name": "Gson / Moshi",
+    "text": "Libraries for serializing and deserializing JSON data in Android apps.",
+    "normalizedName": "gson-moshi"
+  },
+  {
+    "id": 23,
+    "name": "Dependency Injection",
+    "text": "Pattern for managing dependencies using libraries like Dagger or Hilt.",
+    "normalizedName": "dependency-injection"
+  },
+  {
+    "id": 24,
+    "name": "Dagger 2",
+    "text": "Compile-time dependency injection framework for Android and Java.",
+    "normalizedName": "dagger-2"
+  },
+  {
+    "id": 25,
+    "name": "Hilt",
+    "text": "Jetpack library simplifying dependency injection using Dagger under the hood.",
+    "normalizedName": "hilt"
+  },
+  {
+    "id": 26,
+    "name": "Navigation Component",
+    "text": "Library for managing in-app navigation and passing data between destinations.",
+    "normalizedName": "navigation-component"
+  },
+  {
+    "id": 27,
+    "name": "WorkManager",
+    "text": "API for scheduling and executing deferrable background tasks reliably.",
+    "normalizedName": "workmanager"
+  },
+  {
+    "id": 28,
+    "name": "Broadcast Receivers",
+    "text": "Components listening for and responding to system-wide broadcast messages.",
+    "normalizedName": "broadcast-receivers"
+  },
+  {
+    "id": 29,
+    "name": "Services",
+    "text": "Background components running long-running operations without user interaction.",
+    "normalizedName": "services"
+  },
+  {
+    "id": 30,
+    "name": "Foreground Services",
+    "text": "Persistent background tasks with visible notifications, used for tracking or media playback.",
+    "normalizedName": "foreground-services"
+  },
+  {
+    "id": 31,
+    "name": "Content Providers",
+    "text": "Components for sharing structured app data between applications securely.",
+    "normalizedName": "content-providers"
+  },
+  {
+    "id": 32,
+    "name": "Permissions Handling",
+    "text": "Managing runtime permissions for accessing sensitive device data or features.",
+    "normalizedName": "permissions-handling"
+  },
+  {
+    "id": 33,
+    "name": "Notifications",
+    "text": "Building and displaying user alerts with custom layouts and actions.",
+    "normalizedName": "notifications"
+  },
+  {
+    "id": 34,
+    "name": "Firebase Cloud Messaging",
+    "text": "Service for delivering push notifications and messages across devices.",
+    "normalizedName": "firebase-cloud-messaging"
+  },
+  {
+    "id": 35,
+    "name": "Firebase Analytics",
+    "text": "Tool for collecting and analyzing app usage data to understand user behavior.",
+    "normalizedName": "firebase-analytics"
+  },
+  {
+    "id": 36,
+    "name": "Crashlytics",
+    "text": "Crash reporting service for tracking app stability and errors in production.",
+    "normalizedName": "crashlytics"
+  },
+  {
+    "id": 37,
+    "name": "Play Store Publishing",
+    "text": "Process of signing, packaging, and releasing apps to Google Play.",
+    "normalizedName": "play-store-publishing"
+  },
+  {
+    "id": 38,
+    "name": "Gradle",
+    "text": "Build automation system used for dependency management and project configuration in Android.",
+    "normalizedName": "gradle"
+  },
+  {
+    "id": 39,
+    "name": "ProGuard / R8",
+    "text": "Tools for code shrinking, obfuscation, and optimization before release builds.",
+    "normalizedName": "proguard-r8"
+  },
+  {
+    "id": 40,
+    "name": "Testing (JUnit)",
+    "text": "Framework for writing and executing unit tests in Android applications.",
+    "normalizedName": "testing-junit"
+  },
+  {
+    "id": 41,
+    "name": "Espresso",
+    "text": "Android testing library for automating UI interactions and assertions.",
+    "normalizedName": "espresso"
+  },
+  {
+    "id": 42,
+    "name": "Mockito",
+    "text": "Mocking framework for isolating dependencies during unit tests.",
+    "normalizedName": "mockito"
+  },
+  {
+    "id": 43,
+    "name": "App Architecture",
+    "text": "Designing scalable, maintainable Android applications using modern architectural principles.",
+    "normalizedName": "app-architecture"
+  },
+  {
+    "id": 44,
+    "name": "Clean Architecture",
+    "text": "Organizing code into layers separating business logic from UI and data sources.",
+    "normalizedName": "clean-architecture"
+  },
+  {
+    "id": 45,
+    "name": "Performance Optimization",
+    "text": "Improving startup time, memory usage, and UI responsiveness through profiling and tuning.",
+    "normalizedName": "performance-optimization"
+  },
+  {
+    "id": 46,
+    "name": "Battery Optimization",
+    "text": "Reducing background activity and resource consumption to extend battery life.",
+    "normalizedName": "battery-optimization"
+  },
+  {
+    "id": 47,
+    "name": "Security Best Practices",
+    "text": "Protecting sensitive data with encryption, secure storage, and obfuscation techniques.",
+    "normalizedName": "security-best-practices"
+  },
+  {
+    "id": 48,
+    "name": "Accessibility",
+    "text": "Making apps usable for people with disabilities using TalkBack and content descriptions.",
+    "normalizedName": "accessibility"
+  },
+  {
+    "id": 49,
+    "name": "Internationalization",
+    "text": "Adapting apps for multiple languages, regions, and formats using string resources.",
+    "normalizedName": "internationalization"
+  },
+  {
+    "id": 50,
+    "name": "Material Design",
+    "text": "Google’s design language providing guidelines and components for modern Android interfaces.",
+    "normalizedName": "material-design"
+  }
+]

@@ -6,7 +6,8 @@
   "version": "1.0.0",
   "main": "src/index.ts",
   "scripts": {
-    "cli:demo": "ts-node src/cli-demo.ts"
+    "cli:demo": "ts-node src/cli-demo.ts",
+    "generate:catalog": "ts-node src/catalog-generator.ts"
   },
   "dependencies": {
     "@faker-js/faker": "^10.0.0",

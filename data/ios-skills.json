@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Swift",
+    "text": "Modern programming language for iOS development focused on safety, performance, and expressiveness.",
+    "normalizedName": "swift"
+  },
+  {
+    "id": 2,
+    "name": "Objective-C",
+    "text": "Legacy programming language for iOS and macOS applications with dynamic runtime and C-based syntax.",
+    "normalizedName": "objective-c"
+  },
+  {
+    "id": 3,
+    "name": "Xcode",
+    "text": "Apple’s integrated development environment for building, testing, and debugging iOS applications.",
+    "normalizedName": "xcode"
+  },
+  {
+    "id": 4,
+    "name": "SwiftUI",
+    "text": "Declarative UI framework for building reactive, adaptive interfaces across Apple platforms.",
+    "normalizedName": "swiftui"
+  },
+  {
+    "id": 5,
+    "name": "UIKit",
+    "text": "Imperative framework for building iOS interfaces using views, controllers, and event handling.",
+    "normalizedName": "uikit"
+  },
+  {
+    "id": 6,
+    "name": "Interface Builder",
+    "text": "Visual tool in Xcode for creating and connecting UI elements via storyboards and nibs.",
+    "normalizedName": "interface-builder"
+  },
+  {
+    "id": 7,
+    "name": "Auto Layout",
+    "text": "Constraint-based system for defining dynamic and responsive UI layouts.",
+    "normalizedName": "auto-layout"
+  },
+  {
+    "id": 8,
+    "name": "Combine",
+    "text": "Reactive programming framework for handling asynchronous data streams and state changes.",
+    "normalizedName": "combine"
+  },
+  {
+    "id": 9,
+    "name": "Core Data",
+    "text": "Framework for managing model layer objects and persistent storage in iOS apps.",
+    "normalizedName": "core-data"
+  },
+  {
+    "id": 10,
+    "name": "Realm",
+    "text": "Mobile database providing lightweight, high-performance local data storage.",
+    "normalizedName": "realm"
+  },
+  {
+    "id": 11,
+    "name": "SQLite",
+    "text": "Lightweight relational database engine used for local data persistence.",
+    "normalizedName": "sqlite"
+  },
+  {
+    "id": 12,
+    "name": "Concurrency (Async/Await)",
+    "text": "Swift feature for writing structured asynchronous code using async/await syntax.",
+    "normalizedName": "concurrency-asyncawait"
+  },
+  {
+    "id": 13,
+    "name": "Grand Central Dispatch",
+    "text": "Low-level API for managing concurrent tasks across multiple CPU cores.",
+    "normalizedName": "grand-central-dispatch"
+  },
+  {
+    "id": 14,
+    "name": "Operation Queues",
+    "text": "High-level abstraction for managing asynchronous operations with dependencies and priorities.",
+    "normalizedName": "operation-queues"
+  },
+  {
+    "id": 15,
+    "name": "Networking",
+    "text": "Implementation of data communication using URLSession, sockets, and web APIs.",
+    "normalizedName": "networking"
+  },
+  {
+    "id": 16,
+    "name": "URLSession",
+    "text": "Apple’s API for making HTTP requests, downloads, and background transfers.",
+    "normalizedName": "urlsession"
+  },
+  {
+    "id": 17,
+    "name": "Alamofire",
+    "text": "Popular Swift library simplifying HTTP networking and API interaction.",
+    "normalizedName": "alamofire"
+  },
+  {
+    "id": 18,
+    "name": "REST APIs",
+    "text": "Common architectural pattern for client-server communication using HTTP and JSON.",
+    "normalizedName": "rest-apis"
+  },
+  {
+    "id": 19,
+    "name": "GraphQL",
+    "text": "API query language allowing clients to fetch structured and specific data.",
+    "normalizedName": "graphql"
+  },
+  {
+    "id": 20,
+    "name": "JSON Parsing",
+    "text": "Techniques for decoding and encoding JSON data using Codable or third-party libraries.",
+    "normalizedName": "json-parsing"
+  },
+  {
+    "id": 21,
+    "name": "MVVM Architecture",
+    "text": "Design pattern separating data, logic, and UI using models, view models, and views.",
+    "normalizedName": "mvvm-architecture"
+  },
+  {
+    "id": 22,
+    "name": "MVC Architecture",
+    "text": "Classic iOS pattern dividing code into Model, View, and Controller layers.",
+    "normalizedName": "mvc-architecture"
+  },
+  {
+    "id": 23,
+    "name": "VIPER Architecture",
+    "text": "Clean architecture pattern for iOS separating logic into distinct, testable modules.",
+    "normalizedName": "viper-architecture"
+  },
+  {
+    "id": 24,
+    "name": "Dependency Injection",
+    "text": "Design principle for managing dependencies between components in a modular way.",
+    "normalizedName": "dependency-injection"
+  },
+  {
+    "id": 25,
+    "name": "Testing (XCTest)",
+    "text": "Framework for unit, UI, and performance testing in iOS apps.",
+    "normalizedName": "testing-xctest"
+  },
+  {
+    "id": 26,
+    "name": "Snapshot Testing",
+    "text": "Technique for verifying UI appearance by comparing rendered views to stored images.",
+    "normalizedName": "snapshot-testing"
+  },
+  {
+    "id": 27,
+    "name": "Test-Driven Development",
+    "text": "Practice of writing tests before implementation to ensure correctness and maintainability.",
+    "normalizedName": "test-driven-development"
+  },
+  {
+    "id": 28,
+    "name": "App Lifecycle",
+    "text": "Understanding app launch, backgrounding, and termination processes in iOS.",
+    "normalizedName": "app-lifecycle"
+  },
+  {
+    "id": 29,
+    "name": "Memory Management",
+    "text": "Techniques for efficient resource use through ARC and avoiding memory leaks.",
+    "normalizedName": "memory-management"
+  },
+  {
+    "id": 30,
+    "name": "Notifications (Local & Push)",
+    "text": "Implementing user notifications using UNUserNotificationCenter and remote APNs.",
+    "normalizedName": "notifications-local-push"
+  },
+  {
+    "id": 31,
+    "name": "Background Tasks",
+    "text": "Executing limited tasks while the app runs in the background or suspended state.",
+    "normalizedName": "background-tasks"
+  },
+  {
+    "id": 32,
+    "name": "App Extensions",
+    "text": "Adding custom functionality to system components like widgets or share sheets.",
+    "normalizedName": "app-extensions"
+  },
+  {
+    "id": 33,
+    "name": "WidgetKit",
+    "text": "Framework for building home-screen widgets using SwiftUI.",
+    "normalizedName": "widgetkit"
+  },
+  {
+    "id": 34,
+    "name": "Core Animation",
+    "text": "Framework for animating views and layers with high performance.",
+    "normalizedName": "core-animation"
+  },
+  {
+    "id": 35,
+    "name": "Core Graphics",
+    "text": "2D drawing engine for rendering shapes, images, and text at the pixel level.",
+    "normalizedName": "core-graphics"
+  },
+  {
+    "id": 36,
+    "name": "Core Motion",
+    "text": "Framework for accessing accelerometer, gyroscope, and device motion data.",
+    "normalizedName": "core-motion"
+  },
+  {
+    "id": 37,
+    "name": "Core Location",
+    "text": "API for accessing GPS and location data with permissions and accuracy controls.",
+    "normalizedName": "core-location"
+  },
+  {
+    "id": 38,
+    "name": "AVFoundation",
+    "text": "Framework for handling audio and video playback, capture, and editing.",
+    "normalizedName": "avfoundation"
+  },
+  {
+    "id": 39,
+    "name": "Camera and Photos Frameworks",
+    "text": "APIs for capturing images and accessing user photo libraries securely.",
+    "normalizedName": "camera-and-photos-frameworks"
+  },
+  {
+    "id": 40,
+    "name": "Core Bluetooth",
+    "text": "Framework for communicating with Bluetooth Low Energy devices.",
+    "normalizedName": "core-bluetooth"
+  },
+  {
+    "id": 41,
+    "name": "Security Framework",
+    "text": "APIs for handling encryption, keychains, and secure storage of sensitive data.",
+    "normalizedName": "security-framework"
+  },
+  {
+    "id": 42,
+    "name": "Keychain Services",
+    "text": "System for storing small pieces of sensitive user data securely.",
+    "normalizedName": "keychain-services"
+  },
+  {
+    "id": 43,
+    "name": "App Store Connect",
+    "text": "Platform for managing app distribution, metadata, and analytics in the App Store.",
+    "normalizedName": "app-store-connect"
+  },
+  {
+    "id": 44,
+    "name": "TestFlight",
+    "text": "Apple’s beta testing platform for distributing pre-release app versions.",
+    "normalizedName": "testflight"
+  },
+  {
+    "id": 45,
+    "name": "App Distribution",
+    "text": "Managing provisioning profiles, signing, and publishing apps to the App Store.",
+    "normalizedName": "app-distribution"
+  },
+  {
+    "id": 46,
+    "name": "Continuous Integration",
+    "text": "Automating builds and tests for iOS projects using tools like GitHub Actions or Bitrise.",
+    "normalizedName": "continuous-integration"
+  },
+  {
+    "id": 47,
+    "name": "Crashlytics",
+    "text": "Crash reporting tool providing insights into app stability and performance issues.",
+    "normalizedName": "crashlytics"
+  },
+  {
+    "id": 48,
+    "name": "Analytics Integration",
+    "text": "Implementing user and event tracking with Firebase or custom analytics SDKs.",
+    "normalizedName": "analytics-integration"
+  },
+  {
+    "id": 49,
+    "name": "Accessibility",
+    "text": "Ensuring apps are usable by people with disabilities using VoiceOver and semantic labeling.",
+    "normalizedName": "accessibility"
+  },
+  {
+    "id": 50,
+    "name": "Performance Optimization",
+    "text": "Techniques to improve app responsiveness, memory use, and battery efficiency.",
+    "normalizedName": "performance-optimization"
+  }
+]

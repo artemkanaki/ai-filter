@@ -1,0 +1,49 @@
+@startuml
+title AI Catalog Filtering – Demo Flow
+
+actor User
+participant CLI
+participant "LLM (NER|Agent)" as LLM
+database "Vector DB" as VDB
+database "Personnel DB" as DB
+
+User -> CLI: Enter free-form query\n(e.g., "senior backend, Node.js, AWS")
+
+activate CLI
+CLI -> LLM: Prompt with user query
+activate LLM
+
+alt Skill fetch requested
+    LLM -> CLI: Request related skills
+    activate CLI
+    CLI -> VDB: Similarity search / lookup
+    activate VDB
+    VDB --> CLI: Related skills/entities
+    deactivate VDB
+    CLI --> LLM: Enriched context
+    deactivate CLI
+end
+
+LLM --> CLI: Extracted filters\n(role, seniority, skills, etc.)
+
+CLI -> CLI: Validate filters
+
+loop Until filters are valid
+  CLI -> CLI: Validate filters against schema
+    alt Filters invalid
+      CLI -> LLM: Dev message with validation errors\n("Refine to match schema")
+      LLM --> CLI: Corrected filters
+      CLI -> CLI: Re-validate
+    end
+end
+
+deactivate LLM
+
+CLI -> DB: Query with validated filters
+activate DB
+DB --> CLI: Matching results
+deactivate DB
+CLI --> User: Display results
+
+deactivate CLI
+@enduml
