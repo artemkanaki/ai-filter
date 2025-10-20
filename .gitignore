@@ -1,4 +1,4 @@
-.env
+apps/server/.env
 .idea
 node_modules
 ai-filter.iml

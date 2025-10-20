@@ -1,0 +1,248 @@
+/* ===== Theme tokens (CSS custom properties) */
+/*:root {*/
+/*    --bg:        #0f1115;*/
+/*    --panel:     #171a21;*/
+/*    --panel-2:   #1e232d;*/
+/*    --accent:    #4ea1ff;*/
+/*    --accent-2:  #8ad7ff;*/
+/*    --text:      #e6e9ef;*/
+/*    --muted:     #a9b0bc;*/
+/*    --line:      rgba(255, 255, 255, 0.08);*/
+/*    --shadow:    0 10px 25px rgba(0, 0, 0, 0.35);*/
+/*}*/
+
+:root {
+    /* ===== Light theme equivalents ===== */
+    --bg:        #f7f8fb;                      /* background — soft off-white with a hint of blue */
+    --panel:     #ffffff;                      /* main cards/panels — pure white */
+    --panel-2:   #f1f3f7;                      /* secondary panels or inputs — light gray-blue */
+    --accent:    #2563eb;                      /* primary accent — vivid medium blue */
+    --accent-2:  #60a5fa;                      /* lighter gradient end — soft sky blue */
+    --text:      #0f172a;                      /* main text — deep neutral navy */
+    --muted:     #64748b;                      /* secondary text — desaturated blue-gray */
+    --line:      rgba(15, 23, 42, 0.08);       /* borders — subtle dark gray line */
+    --shadow:    0 10px 25px rgba(2, 6, 23, 0.06); /* soft cool shadow */
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --bg:        #f7f8fb;
+        --panel:     #ffffff;
+        --panel-2:   #f2f4f8;
+        --accent:    #2563eb;
+        --accent-2:  #60a5fa;
+        --text:      #0f172a;
+        --muted:     #475569;
+        --line:      rgba(15, 23, 42, 0.08);
+        --shadow:    0 10px 25px rgba(2, 6, 23, 0.06);
+    }
+}
+
+/* ===== Base */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font: 14px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    color: var(--text);
+    background: var(--bg);
+}
+
+/* ===== Layout */
+#root {
+    max-width: 1100px;
+    padding: 32px 20px 64px;
+    margin: 0 auto;
+}
+
+h2, h3 {
+    margin: 24px 0 12px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+h2 { font-size: 22px; }
+h3 { font-size: 16px; color: var(--muted); }
+
+p {
+    margin: 6px 0;
+    color: var(--muted);
+}
+
+p strong,
+p span {
+    color: var(--text);
+}
+
+/* ===== Search bar */
+.search-bar,
+#root > div:first-child {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: var(--shadow);
+    margin-bottom: 22px;
+}
+
+.search {
+    width: 100%;
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    color: var(--text);
+    padding: 12px 14px;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.search::placeholder {
+    color: rgba(168, 176, 188, 0.75);
+}
+
+.search:focus {
+    border-color: rgba(78,161,255,0.55);
+    box-shadow: 0 0 0 4px rgba(78,161,255,0.18);
+    /* subtle brighten on focus */
+    background: linear-gradient(0deg, transparent, transparent), var(--panel-2);
+}
+
+button {
+    appearance: none;
+    border: 0;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(180deg, var(--accent), var(--accent-2));
+    box-shadow: 0 6px 16px rgba(78,161,255,0.35);
+    transition: transform 120ms ease, filter 160ms ease, box-shadow 160ms ease;
+}
+
+button:hover { filter: brightness(1.05); }
+button:active { transform: translateY(1px); }
+button:disabled {
+    cursor: not-allowed;
+    filter: grayscale(0.3) brightness(0.9);
+    opacity: 0.7;
+    box-shadow: none;
+}
+
+/* ===== Results grid */
+.results {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+@media (min-width: 760px) {
+    .results { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1100px) {
+    .results { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+/* ===== Record card */
+.person-record {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 14px 14px 12px;
+    box-shadow: var(--shadow);
+    transition: transform 120ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.person-record:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+    border-color: rgba(78,161,255,0.35);
+}
+
+.person-record p { margin: 6px 0; }
+
+.person-record-title {
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.35;
+    margin-bottom: 8px;
+    color: var(--text);
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.person-record-title::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--line), transparent);
+}
+
+.person-record-details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 10px;
+    row-gap: 6px;
+    margin-left: 0;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+.person-record-details span {
+    margin-top: 3px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    font-size: 11px;
+    vertical-align: bottom;
+}
+
+/* ===== Utilities */
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+.muted { color: var(--muted); }
+
+.hr {
+    height: 1px;
+    background: var(--line);
+    margin: 16px 0;
+}
+
+/* ===== Headings and meta above results */
+#root > h3 + p,
+#root > h3 + p + p,
+#root > h3 + p + p + p {
+    background: var(--panel-2);
+    border: 1px dashed var(--line);
+    padding: 6px 10px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+#root > h2 {
+    margin-top: 18px;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+}
+
+/* ===== Accessible focus */
+:focus-visible {
+    outline: 3px solid rgba(78,161,255,0.6);
+    outline-offset: 2px;
+    border-radius: 8px;
+}

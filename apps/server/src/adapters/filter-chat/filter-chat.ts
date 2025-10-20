@@ -28,7 +28,7 @@ export interface ILlmAdapterProps {
 
 export class FilterChatAdapter {
   private readonly dictionaries: IContextDictionaries;
-  private readonly context: ChatMessage[];
+  private context: ChatMessage[];
 
   private readonly skillDb: SkillDb;
 
@@ -132,6 +132,10 @@ export class FilterChatAdapter {
         throw error;
       }
     }
+  }
+
+  public reset() {
+    this.context = [];
   }
 
   private initializeContext(userMessage: string) {
